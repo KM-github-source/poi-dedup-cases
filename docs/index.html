@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#112c3b"><meta name="description" content="POI 去重 Case 对照查看器：双方地点、Google 情报、关键图片与完整三方来源。">
+  <title>POI Pair Atlas · 去重评估</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%23112c3b'/%3E%3Cpath d='M20 7a10 10 0 0 0-10 10c0 8 10 17 10 17s10-9 10-17A10 10 0 0 0 20 7' fill='%2357cdb8'/%3E%3Ccircle cx='20' cy='17' r='4' fill='%23112c3b'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./styles.css?v=20261217-dedup"><script type="module" src="./app.js?v=20261217-dedup"></script>
+</head>
+<body>
+  <header class="app-header">
+    <a class="brand" href="./" aria-label="POI Pair Atlas 首页"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M18 4A11 11 0 0 0 7 15c0 9 11 18 11 18s11-9 11-18A11 11 0 0 0 18 4Z" fill="currentColor"/><circle cx="18" cy="15" r="4" fill="#112c3b"/></svg><span>POI PAIR <strong>ATLAS</strong></span></a>
+    <div class="header-dataset"><span class="header-divider"></span><span>去重评估</span><span id="header-stat" class="header-stat">正在读取数据</span></div>
+    <a class="release-link" href="https://github.com/KM-github-source/poi-dedup-cases" target="_blank" rel="noopener noreferrer">GitHub 数据仓库</a>
+  </header>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Case 列表">
+      <div class="sidebar-intro"><span class="eyebrow">CASE EXPLORER</span><h2>探索数据集</h2><p>双方地点并排，逐条核对情报。</p></div>
+      <div class="search-wrap"><label for="search-input" class="screen-reader-only">搜索双方名称、POI ID 或 Case ID</label><span aria-hidden="true">⌕</span><input id="search-input" type="search" placeholder="双方名称 / POI ID / Case ID" autocomplete="off" spellcheck="false"></div>
+      <div class="filter-wrap"><label for="label-filter">target_label</label><select id="label-filter"><option value="">全部</option><option value="Yes">Yes</option><option value="No">No</option></select></div>
+      <div class="list-heading"><span>CASE 列表</span><span id="search-count">正在读取索引</span></div>
+      <div id="dataset-status" class="dataset-status" role="status" aria-live="polite">正在连接数据源…</div>
+      <div id="case-list" class="case-list" aria-label="Case 搜索结果"></div>
+      <button id="list-more" class="button load-more sidebar-more" type="button" hidden>加载更多 Case</button>
+      <div class="sidebar-footer">完整数据 · 按需读取分片</div>
+    </aside>
+    <main class="workspace">
+      <div class="case-toolbar">
+        <div class="toolbar-leading"><button id="sidebar-toggle" class="button sidebar-toggle" type="button" aria-controls="sidebar" aria-expanded="false">Case 列表</button><span class="eyebrow toolbar-label">POI 去重对照工作台</span></div>
+        <div class="case-navigation"><span id="case-position">等待索引</span><button id="prev-case" class="button" type="button" disabled>上一条</button><button id="next-case" class="button" type="button" disabled>下一条</button><button id="copy-link" class="button" type="button">复制 Case 链接</button></div>
+      </div>
+      <header class="case-header"><div class="case-kicker">POI PAIR DETAIL</div><h1 id="case-heading">加载地点信息</h1><p id="case-subtitle">正在读取去重评估数据集。</p></header>
+      <div id="case-loading" class="loading-panel" role="status" aria-live="polite"><div><span class="loading-spinner" aria-hidden="true"></span><span id="load-message">正在载入数据索引…</span></div><progress id="load-progress" value="0" max="100" aria-label="分片加载进度"></progress></div>
+      <div id="case-error" class="error-panel" role="alert" hidden></div>
+      <div id="case-content" class="case-content" hidden></div>
+      <footer class="workspace-footer"><span>POI Pair Atlas</span><span>点击图片放大 · 原始来源完整保留</span></footer>
+    </main>
+  </div>
+  <dialog id="lightbox" class="lightbox" aria-label="图片放大查看">
+    <div class="lightbox-stage"><button id="lightbox-close" class="button lightbox-close" type="button" aria-label="关闭图片">关闭</button><img id="lightbox-image" alt=""><div id="lightbox-error" class="lightbox-error" hidden>图片加载失败，可通过下方原图链接访问。</div></div>
+    <div class="lightbox-controls"><div class="lightbox-caption"><strong id="lightbox-title">图片</strong><span id="lightbox-count"></span></div><div class="lightbox-navigation"><button id="lightbox-prev" class="button" type="button">上一张</button><button id="lightbox-next" class="button" type="button">下一张</button><a id="lightbox-original" class="button" target="_blank" rel="noopener noreferrer">打开原图</a></div></div>
+  </dialog>
+</body>
+</html>

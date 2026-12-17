@@ -1,0 +1,57 @@
+{
+  "format_version": 1,
+  "dataset": "POI pair deduplication · independent false positives",
+  "total_records": 106,
+  "index": "index.json",
+  "index_bytes": 28487,
+  "index_sha256": "a94f3d8a34739a9c5598042f8e48a83ec5f98b9d49b60410d8c8db4f14b5000e",
+  "shards": [
+    {
+      "file": "shard-000.json.gz",
+      "record_count": 18,
+      "compressed_bytes": 982265,
+      "uncompressed_bytes": 4138505,
+      "sha256": "a47035027ca6e927e0f8e0415736bba0d7c1a234c9544de40d4500dbbcd54078"
+    },
+    {
+      "file": "shard-001.json.gz",
+      "record_count": 17,
+      "compressed_bytes": 927199,
+      "uncompressed_bytes": 4111154,
+      "sha256": "657c65ee09cf87c60676c8f2429fc3b3accdbadd4ad006652e9191e8cb1d5fe7"
+    },
+    {
+      "file": "shard-002.json.gz",
+      "record_count": 9,
+      "compressed_bytes": 925919,
+      "uncompressed_bytes": 4068870,
+      "sha256": "84cc0b07707c65cc3e2dcfb9963584228a0c55cb4a06f8f84bcd143d07a4a8d7"
+    },
+    {
+      "file": "shard-003.json.gz",
+      "record_count": 18,
+      "compressed_bytes": 875589,
+      "uncompressed_bytes": 4084776,
+      "sha256": "e7ee82ba038189ff29752d519523b84cfd77843c2609d74db6c9a27c536b2646"
+    },
+    {
+      "file": "shard-004.json.gz",
+      "record_count": 20,
+      "compressed_bytes": 843986,
+      "uncompressed_bytes": 3944949,
+      "sha256": "aaeda4f4a934c54d4fdbd082346d0b851b384b27a76869b9336cb7f230c21dc0"
+    },
+    {
+      "file": "shard-005.json.gz",
+      "record_count": 24,
+      "compressed_bytes": 729810,
+      "uncompressed_bytes": 3653398,
+      "sha256": "a039c9ea9a2bfed71f3b4c513542aeaca5bc1d2dfb94c808561a5e2d27ff9b17"
+    }
+  ],
+  "total_compressed_bytes": 5284768,
+  "total_uncompressed_bytes": 24001652,
+  "source_bytes": 26258322,
+  "source_sha256": "341c0ca47604b2b4eba3995e8fd4b87d0f217fea5225ff94548ea303f7d81b83",
+  "oversized_cases": []
+}
