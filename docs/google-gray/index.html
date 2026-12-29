@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="color-scheme" content="light">
+  <title>误判复盘 · Google Gray | POI Atlas</title>
+  <link rel="icon" href="logo.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <button class="square mobile" id="menu" aria-label="查看案例列表" aria-controls="drawer" aria-expanded="false" data-icon="menu"></button>
+    <img class="logo" src="logo.svg" alt="" width="34" height="34">
+    <strong class="brand">POI Atlas</strong>
+    <span class="crumb">Google Gray</span><span class="crumb-arrow" data-icon="next"></span><b class="section">误判复盘</b>
+    <div class="actions">
+      <button id="help" aria-label="评估口径"><span data-icon="info"></span><span>评估口径</span></button>
+      <button id="export" class="primary" aria-label="导出当前筛选的 CSV" disabled><span data-icon="download"></span><span>导出 CSV</span></button>
+    </div>
+  </header>
+  <div class="workspace">
+    <div id="shade" hidden></div>
+    <aside id="drawer" aria-label="案例列表">
+      <div class="filters">
+        <div class="row">
+          <h2>误判案例</h2>
+          <label class="switch sort"><span data-icon="sort"></span><span id="orderText">图片优先</span>
+            <select id="order" aria-label="案例排序"><option value="photo">图片优先</option><option value="id">编号升序</option><option value="near">距离从近到远</option><option value="far">距离从远到近</option></select>
+          </label>
+          <button id="closeMenu" class="square mobile" aria-label="关闭列表" data-icon="close"></button>
+        </div>
+        <div class="search">
+          <span data-icon="search"></span>
+          <input type="search" id="search" placeholder="搜索编号、地点、地址或 Place ID" aria-label="搜索案例" autocomplete="off">
+        </div>
+        <div id="filters" aria-label="按误判类型筛选"></div>
+        <div class="row strip">
+          <span id="num" aria-live="polite">加载中…</span>
+          <label class="switch"><span data-icon="filter"></span><span id="modeText">全部判定方式</span><span data-icon="down"></span>
+            <select id="mode" aria-label="按判定方式筛选"><option value="">全部判定方式</option><option value="multimodal">多模态</option><option value="static">规则直判</option><option value="text">纯文本</option></select>
+          </label>
+        </div>
+      </div>
+      <nav id="list" aria-label="选择案例"></nav>
+    </aside>
+    <main id="detail" tabindex="-1"><div class="empty">正在加载误判案例…</div></main>
+  </div>
+  <dialog id="guide" aria-labelledby="guideTitle">
+    <div class="row"><h2 id="guideTitle">评估口径</h2><button class="square" aria-label="关闭" data-icon="close" data-close></button></div>
+    <p>Google Gray 共 200 条。按最终判定 <code>final_answer</code> 与人审标签 <code>audited_status</code> 对照，147 条给出明确判断，其中 117 条正确，30 条误判。另有 53 条 Uncertain 未计入误判。</p>
+    <p><span class="pill Yes">误合并</span> 最终判定 Yes，人审为 2，实际是不同地点。</p>
+    <p><span class="pill No">漏合并</span> 最终判定 No，人审为 1，实际是同一地点。</p>
+    <p>30 条误判包含 22 条多模态、1 条纯文本、7 条规则直判。规则直判由两侧选中同一个 Google Place ID 触发，未调用模型。</p>
+    <h3>查看案例</h3>
+    <p>默认按两侧原始 POI 可预览图片去重后的数量降序排列。距离采用原始 POI 对的距离。Google 候选按原始顺序列出，匹配项可能来自另一侧的候选列表。部分图片未公开，图片计数保留原始数量。</p>
+    <p>用 <kbd>←</kbd> <kbd>→</kbd> 切换案例或大图，按 <kbd>Esc</kbd> 关闭弹窗。导出 CSV 只包含当前筛选结果的摘要。</p>
+  </dialog>
+  <dialog id="viewer" aria-label="图片预览">
+    <div class="row"><strong id="photoTitle"></strong><button data-close class="square" data-icon="close" aria-label="关闭大图"></button></div>
+    <div class="slide">
+      <button id="lastPic" class="square" data-icon="prev" aria-label="上一张"></button>
+      <img id="full" alt="">
+      <button id="nextPic" class="square" data-icon="next" aria-label="下一张"></button>
+    </div>
+    <div id="counter"></div>
+  </dialog>
+  <div id="notice" role="status" hidden></div>
+</body>
+</html>

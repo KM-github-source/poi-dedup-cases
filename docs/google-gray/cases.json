@@ -1,0 +1,5128 @@
+[
+  {
+    "id": "17",
+    "final_answer": "No",
+    "audited_status": "1",
+    "mode": "multimodal",
+    "distance": 292.6403633239726,
+    "pair": "google_truth_pair",
+    "sharedCount": 1,
+    "sides": [
+      {
+        "name": "Colchões Ortobom",
+        "address": "R. Princesa Isabel - Centro, Joinville - SC, 89201-127, Brazil",
+        "coords": [
+          -26.2997552,
+          -48.8448084
+        ],
+        "type": "Shopping / Home and Living / Furniture And Home Store",
+        "sources": [
+          "google_api"
+        ],
+        "gid": "ChIJAVzKBaqx3pQRdqw9G4FSe3c",
+        "photos": [
+          "001"
+        ],
+        "inputs": [
+          "001"
+        ],
+        "selected": {
+          "name": "Colchões Ortobom",
+          "address": "R. Princesa Isabel - Centro, Joinville - SC, 89201-127, Brazil",
+          "coords": [
+            -26.2997552,
+            -48.8448084
+          ],
+          "gid": "ChIJAVzKBaqx3pQRdqw9G4FSe3c",
+          "kind": "furniture_store",
+          "n": 1,
+          "status": "OPERATIONAL",
+          "source": "googles",
+          "match": "matched_google_source_id",
+          "photos": [
+            "001"
+          ]
+        },
+        "candidates": [
+          {
+            "name": "Colchões Ortobom",
+            "address": "R. Dr. João Colin, 613 - Centro, Joinville - SC, 89201-299, Brazil",
+            "coords": [
+              -26.2957803,
+              -48.8480056
+            ],
+            "gid": "ChIJHQNJzjCw3pQRZqyMHmQjpr4",
+            "kind": "furniture_store",
+            "n": 6,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Colchões Ortobom",
+            "address": "R. Princesa Isabel - Centro, Joinville - SC, 89201-127, Brazil",
+            "coords": [
+              -26.2997552,
+              -48.8448084
+            ],
+            "gid": "ChIJAVzKBaqx3pQRdqw9G4FSe3c",
+            "kind": "furniture_store",
+            "n": 1,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Colchões Ortobom",
+            "address": "Loja de Shopping - R. Visc. de Taunay - Centro, Joinville - SC, 89201-142, Brazil",
+            "coords": [
+              -26.3034292,
+              -48.8491644
+            ],
+            "gid": "ChIJ7ygr30ew3pQRhNtAa0IW2Sw",
+            "kind": "furniture_store",
+            "n": 0,
+            "status": "OPERATIONAL"
+          }
+        ],
+        "photoCount": 1,
+        "inputCount": 1
+      },
+      {
+        "name": "Colchões Ortobom",
+        "address": "R. Princesa Isabel - Centro, Joinville - SC, 89201-127, Brazil",
+        "coords": [
+          -26.300298,
+          -48.84768
+        ],
+        "type": "Shopping / Home and Living / Furniture And Home Store",
+        "sources": [
+          "tomtom",
+          "osm",
+          "google_api"
+        ],
+        "gid": "",
+        "photos": [
+          "001"
+        ],
+        "inputs": [],
+        "selected": {
+          "name": "Colchões Ortobom",
+          "address": "Loja de Shopping - R. Visc. de Taunay - Centro, Joinville - SC, 89201-142, Brazil",
+          "coords": [
+            -26.3034292,
+            -48.8491644
+          ],
+          "gid": "ChIJ7ygr30ew3pQRhNtAa0IW2Sw",
+          "kind": "furniture_store",
+          "n": 0,
+          "status": "OPERATIONAL",
+          "source": "corr_googles",
+          "match": "matched_google_source_id",
+          "photos": []
+        },
+        "candidates": [
+          {
+            "name": "Colchões Ortobom",
+            "address": "R. Dr. João Colin, 613 - Centro, Joinville - SC, 89201-299, Brazil",
+            "coords": [
+              -26.2957803,
+              -48.8480056
+            ],
+            "gid": "ChIJHQNJzjCw3pQRZqyMHmQjpr4",
+            "kind": "furniture_store",
+            "n": 6,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Colchões Ortobom",
+            "address": "Loja de Shopping - R. Visc. de Taunay - Centro, Joinville - SC, 89201-142, Brazil",
+            "coords": [
+              -26.3034292,
+              -48.8491644
+            ],
+            "gid": "ChIJ7ygr30ew3pQRhNtAa0IW2Sw",
+            "kind": "furniture_store",
+            "n": 0,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Colchões Ortobom",
+            "address": "R. Blumenau, 600 - Centro, Joinville - SC, 89204-248, Brazil",
+            "coords": [
+              -26.294913899999997,
+              -48.850077
+            ],
+            "gid": "ChIJg4BYzQWx3pQR13Cgafo4TLA",
+            "kind": "furniture_store",
+            "n": 4,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Colchões Ortobom",
+            "address": "R. Princesa Isabel - Centro, Joinville - SC, 89201-127, Brazil",
+            "coords": [
+              -26.2997552,
+              -48.8448084
+            ],
+            "gid": "ChIJAVzKBaqx3pQRdqw9G4FSe3c",
+            "kind": "furniture_store",
+            "n": 1,
+            "status": "OPERATIONAL"
+          }
+        ],
+        "photoCount": 1,
+        "inputCount": 0
+      }
+    ],
+    "decisions": [
+      {
+        "answer": "No",
+        "score": 0.9574033774701999
+      },
+      {
+        "answer": "No",
+        "score": 0.921642095698165
+      }
+    ],
+    "sharedInputs": [],
+    "sharedInputCount": 0
+  },
+  {
+    "id": "18",
+    "final_answer": "No",
+    "audited_status": "1",
+    "mode": "multimodal",
+    "distance": 124.93485762732185,
+    "pair": "google_truth_pair",
+    "sharedCount": 0,
+    "sides": [
+      {
+        "name": "Consultorio Odontológico",
+        "address": "Cra. 12 #16-14, Tunja, Boyacá, Colombia",
+        "coords": [
+          5.5296209,
+          -73.3651091
+        ],
+        "type": "Healthcare / Clinic / Dentist Clinic",
+        "sources": [
+          "google_api"
+        ],
+        "gid": "ChIJBQZFwYZ9ao4RTt6K1aXFUUU",
+        "photos": [
+          "002",
+          "003",
+          "005",
+          "004"
+        ],
+        "inputs": [
+          "002",
+          "003",
+          "004",
+          "005"
+        ],
+        "selected": {
+          "name": "Odontóloga Dra. Ximena Urazán G.",
+          "address": "Edificio Green Life, Av Universitaria #52-102 local 403, Tunja, Boyacá, Colombia",
+          "coords": [
+            5.557054099999999,
+            -73.34468660000002
+          ],
+          "gid": "ChIJBQZFwYZ9ao4RTt6K1aXFUUU",
+          "kind": "dentist",
+          "n": 5,
+          "status": "OPERATIONAL",
+          "source": "googles",
+          "match": "matched_google_source_id",
+          "photos": [
+            "002",
+            "003",
+            "004",
+            "005"
+          ]
+        },
+        "candidates": [
+          {
+            "name": "Odontología en Tunja, Dra Angela Paola Ramirez, consultorio odontológico en tunja",
+            "address": "Cl. 17 #11-51, Tunja, Boyacá, Colombia",
+            "coords": [
+              5.5303783,
+              -73.364369
+            ],
+            "gid": "ChIJ21KZTH19ao4RPCh-5N9t1l0",
+            "kind": "dentist",
+            "n": 3,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Consultorios Odontólogicos Dr. Michael Ernesto Quinche R.",
+            "address": "Cra. 15 #15a 70, Tunja, Boyacá, Colombia",
+            "coords": [
+              5.529675999999999,
+              -73.36861569999999
+            ],
+            "gid": "ChIJrfXnB9V9ao4R28_-fthNye0",
+            "kind": "dental_clinic",
+            "n": 4,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Consultorio Odontológico Dr. Eduar Leal Álvarez",
+            "address": "Calle 21A #No. 10-57, Centro, Tunja, Boyacá, Colombia",
+            "coords": [
+              5.5348261,
+              -73.36205369999999
+            ],
+            "gid": "ChIJY7HyYWV9ao4RmZMsQC34hwM",
+            "kind": "dental_clinic",
+            "n": 4,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Odontología Especializada",
+            "address": "Cra. 12 #18-21 piso 2, Tunja, Boyacá, Colombia",
+            "coords": [
+              5.531899699999999,
+              -73.3645451
+            ],
+            "gid": "ChIJmcpvkAl9ao4RV3kN2tXF5ZI",
+            "kind": "dental_clinic",
+            "n": 1,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Odontóloga Dra. Ximena Urazán G.",
+            "address": "Edificio Green Life, Av Universitaria #52-102 local 403, Tunja, Boyacá, Colombia",
+            "coords": [
+              5.557054099999999,
+              -73.34468660000002
+            ],
+            "gid": "ChIJBQZFwYZ9ao4RTt6K1aXFUUU",
+            "kind": "dentist",
+            "n": 5,
+            "status": "OPERATIONAL"
+          }
+        ],
+        "photoCount": 5,
+        "inputCount": 5
+      },
+      {
+        "name": "Consultorio Odontologico Dra Claudia Monica Torres",
+        "address": "Tunja, Boyacá, Colombia",
+        "coords": [
+          5.530452,
+          -73.36435
+        ],
+        "type": "Healthcare / Clinic / Clinic",
+        "sources": [
+          "google_api"
+        ],
+        "gid": "",
+        "photos": [
+          "008"
+        ],
+        "inputs": [
+          "008"
+        ],
+        "selected": {
+          "name": "Consultorio Odontologico Dra Claudia Monica Torres",
+          "address": "Tunja, Boyaca, Colombia",
+          "coords": [
+            5.5304521,
+            -73.3643496
+          ],
+          "gid": "ChIJ87T_0oZ9ao4RuxsIXt-zXJ8",
+          "kind": "doctor",
+          "n": 1,
+          "status": "OPERATIONAL",
+          "source": "corr_googles",
+          "match": "matched_google_source_id",
+          "photos": [
+            "008"
+          ]
+        },
+        "candidates": [
+          {
+            "name": "Consultorio Odontologico Dra Claudia Monica Torres",
+            "address": "Tunja, Boyaca, Colombia",
+            "coords": [
+              5.5304521,
+              -73.3643496
+            ],
+            "gid": "ChIJ87T_0oZ9ao4RuxsIXt-zXJ8",
+            "kind": "doctor",
+            "n": 1,
+            "status": "OPERATIONAL"
+          }
+        ],
+        "photoCount": 1,
+        "inputCount": 1
+      }
+    ],
+    "decisions": [
+      {
+        "answer": "No",
+        "score": 0.9965853754249901
+      },
+      {
+        "answer": "No",
+        "score": 0.9937892775311592
+      }
+    ],
+    "sharedInputs": [],
+    "sharedInputCount": 0
+  },
+  {
+    "id": "31",
+    "final_answer": "No",
+    "audited_status": "1",
+    "mode": "multimodal",
+    "distance": 71.0472605583982,
+    "pair": "google_truth_pair",
+    "sharedCount": 0,
+    "sides": [
+      {
+        "name": "De Linde",
+        "address": "Zeelaan 2, 8380 Brugge, Belgium",
+        "coords": [
+          51.2566171,
+          3.1951087
+        ],
+        "type": "Other / Other / Other",
+        "sources": [
+          "google_api"
+        ],
+        "gid": "ChIJAQBQn_RWw0cRHsf08ex2WxA",
+        "photos": [
+          "009"
+        ],
+        "inputs": [
+          "009"
+        ],
+        "selected": {
+          "name": "De Linde",
+          "address": "Zeelaan 2, 8380 Brugge, Belgium",
+          "coords": [
+            51.25661710000001,
+            3.1951087
+          ],
+          "gid": "ChIJAQBQn_RWw0cRHsf08ex2WxA",
+          "kind": "point_of_interest",
+          "n": 1,
+          "status": "CLOSED_PERMANENTLY",
+          "source": "googles",
+          "match": "matched_google_source_id",
+          "photos": [
+            "009"
+          ]
+        },
+        "candidates": [
+          {
+            "name": "De Linde",
+            "address": "De Linde, 8310 Brugge, Belgium",
+            "coords": [
+              51.2105209,
+              3.2765433
+            ],
+            "gid": "ChIJg8JBFhtaw0cRmn8vx6xeNNI",
+            "kind": "",
+            "n": 0,
+            "status": ""
+          },
+          {
+            "name": "Crematorium Blauwe Toren",
+            "address": "Zeelaan 2, 8380 Brugge, Belgium",
+            "coords": [
+              51.25661710000001,
+              3.1951087
+            ],
+            "gid": "ChIJh1q_j19Ww0cRfuiZW9HMw0w",
+            "kind": "service",
+            "n": 3,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Parkbegraafplaats Blauwe Toren🪦",
+            "address": "Zeelaan 2, 8380 Brugge, Belgium",
+            "coords": [
+              51.254844,
+              3.1934959999999997
+            ],
+            "gid": "ChIJBbGcs0JWw0cRiFnLfv6-GhU",
+            "kind": "cemetery",
+            "n": 4,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "De Linde",
+            "address": "Zeelaan 2, 8380 Brugge, Belgium",
+            "coords": [
+              51.25661710000001,
+              3.1951087
+            ],
+            "gid": "ChIJAQBQn_RWw0cRHsf08ex2WxA",
+            "kind": "point_of_interest",
+            "n": 1,
+            "status": "CLOSED_PERMANENTLY"
+          }
+        ],
+        "photoCount": 1,
+        "inputCount": 1
+      },
+      {
+        "name": "Hoeve De Linde",
+        "address": "Zeelaan 2, 8000, Brügge, België",
+        "coords": [
+          51.256103,
+          3.194503
+        ],
+        "type": "Office and Industrial / Organization / Community Office",
+        "sources": [
+          "osm",
+          "tomtom"
+        ],
+        "gid": "",
+        "photos": [],
+        "inputs": [
+          "010",
+          "011",
+          "012",
+          "013"
+        ],
+        "selected": {
+          "name": "Hoeve de Linde",
+          "address": "Schuttebergsweg 5, 6291 NG Vaals, Netherlands",
+          "coords": [
+            50.764431099999996,
+            6.0011665
+          ],
+          "gid": "ChIJeSlPdrqQwEcR5zcrGJF-mCU",
+          "kind": "cafe",
+          "n": 4,
+          "status": "OPERATIONAL",
+          "source": "corr_googles",
+          "match": "matched_google_exact_name",
+          "photos": [
+            "010",
+            "011",
+            "012",
+            "013"
+          ]
+        },
+        "candidates": [
+          {
+            "name": "Hoeve de Linde",
+            "address": "Schuttebergsweg 5, 6291 NG Vaals, Netherlands",
+            "coords": [
+              50.764431099999996,
+              6.0011665
+            ],
+            "gid": "ChIJeSlPdrqQwEcR5zcrGJF-mCU",
+            "kind": "cafe",
+            "n": 4,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Hoeve de Linde - Holiday Home",
+            "address": "6291 NG Vaals, Netherlands",
+            "coords": [
+              50.764320399999995,
+              6.00035
+            ],
+            "gid": "ChIJOf2VCrqQwEcRWI54TvsTKDg",
+            "kind": "lodging",
+            "n": 0,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Hoeve de Linde - Two-Bedroom House",
+            "address": "6291 NG Vaals, Netherlands",
+            "coords": [
+              50.764320399999995,
+              6.00035
+            ],
+            "gid": "ChIJOf2VCrqQwEcRI1kIWu36nwY",
+            "kind": "lodging",
+            "n": 0,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Crematorium Blauwe Toren",
+            "address": "Zeelaan 2, 8380 Brugge, Belgium",
+            "coords": [
+              51.25661710000001,
+              3.1951087
+            ],
+            "gid": "ChIJh1q_j19Ww0cRfuiZW9HMw0w",
+            "kind": "service",
+            "n": 3,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Parkbegraafplaats Blauwe Toren🪦",
+            "address": "Zeelaan 2, 8380 Brugge, Belgium",
+            "coords": [
+              51.254844,
+              3.1934959999999997
+            ],
+            "gid": "ChIJBbGcs0JWw0cRiFnLfv6-GhU",
+            "kind": "cemetery",
+            "n": 4,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Hoeve Cortvriendt",
+            "address": "Oliebaan 4, 8000 Brugge, Belgium",
+            "coords": [
+              51.2165293,
+              3.232372
+            ],
+            "gid": "ChIJz7p5fctQw0cRtEGbTsgEfDA",
+            "kind": "belgian_restaurant",
+            "n": 4,
+            "status": "OPERATIONAL"
+          }
+        ],
+        "photoCount": 0,
+        "inputCount": 4
+      }
+    ],
+    "decisions": [
+      {
+        "answer": "No",
+        "score": 0.9918148232917676
+      },
+      {
+        "answer": "No",
+        "score": 0.9870596633527219
+      }
+    ],
+    "sharedInputs": [],
+    "sharedInputCount": 0
+  },
+  {
+    "id": "35",
+    "final_answer": "Yes",
+    "audited_status": "2",
+    "mode": "static",
+    "distance": 945.7358241163134,
+    "pair": "google_truth_pair",
+    "sharedCount": 0,
+    "sides": [
+      {
+        "name": "Mcd Cafe",
+        "address": "Acıbadem, Çeçen Sok. No 25, 34660 Üsküdar/İstanbul, Türkiye",
+        "coords": [
+          41.00198,
+          29.0550842
+        ],
+        "type": "Food and Drink / Drinks / Coffee Shop",
+        "sources": [
+          "google_api"
+        ],
+        "gid": "ChIJVVVVifrHyhQRE9tu7PItJCs",
+        "photos": [
+          "014"
+        ],
+        "inputs": [],
+        "selected": {
+          "name": "Mcd Cafe",
+          "address": "Acıbadem, Çeçen Sok. No 25, 34660 Üsküdar/İstanbul, Türkiye",
+          "coords": [
+            41.001979999999996,
+            29.055084200000003
+          ],
+          "gid": "ChIJVVVVifrHyhQRE9tu7PItJCs",
+          "kind": "cafe",
+          "n": 1,
+          "status": "CLOSED_PERMANENTLY",
+          "source": "googles",
+          "match": "matched_google_source_id",
+          "photos": [
+            "014"
+          ]
+        },
+        "candidates": [
+          {
+            "name": "McDonald's",
+            "address": "Acıbadem, Acıbadem Cd. No:128, 34718 Kadıköy/İstanbul, Türkiye",
+            "coords": [
+              41.0031776,
+              29.044073099999995
+            ],
+            "gid": "ChIJQ5fcZwi4yhQRz7A43yQtrrQ",
+            "kind": "fast_food_restaurant",
+            "n": 8,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "McDonald's",
+            "address": "Acıbadem, Çeçen Sok. No:25, 34660 Üsküdar/İstanbul, Türkiye",
+            "coords": [
+              41.0008597,
+              29.0549358
+            ],
+            "gid": "ChIJmbaEe_rHyhQRXu4rlqTRy6g",
+            "kind": "fast_food_restaurant",
+            "n": 7,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Mc Donalds",
+            "address": "Ünalan, 34700 Üsküdar/İstanbul, Türkiye",
+            "coords": [
+              41.0044195,
+              29.071386
+            ],
+            "gid": "ChIJv6oUZR3HyhQRYXt-Q-ICvlU",
+            "kind": "fast_food_restaurant",
+            "n": 4,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "McDonald's",
+            "address": "Sultantepe, Selmani Pak Cd. No:33 No:33, 34673 Üsküdar/İstanbul, Türkiye",
+            "coords": [
+              41.02599370000001,
+              29.016378699999997
+            ],
+            "gid": "ChIJoVJArI63yhQRKH-LKCgSxaA",
+            "kind": "fast_food_restaurant",
+            "n": 5,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Mcd Cafe",
+            "address": "Acıbadem, Çeçen Sok. No 25, 34660 Üsküdar/İstanbul, Türkiye",
+            "coords": [
+              41.001979999999996,
+              29.055084200000003
+            ],
+            "gid": "ChIJVVVVifrHyhQRE9tu7PItJCs",
+            "kind": "cafe",
+            "n": 1,
+            "status": "CLOSED_PERMANENTLY"
+          }
+        ],
+        "photoCount": 1,
+        "inputCount": 0
+      },
+      {
+        "name": "McD Cafe",
+        "address": "Acıbadem Caddesi, Acibadem, Turkey",
+        "coords": [
+          41.003269,
+          29.043948
+        ],
+        "type": "Food and Drink / Drinks / Coffee Shop",
+        "sources": [
+          "tomtom"
+        ],
+        "gid": "",
+        "photos": [],
+        "inputs": [],
+        "selected": {
+          "name": "Mcd Cafe",
+          "address": "Acıbadem, Çeçen Sok. No 25, 34660 Üsküdar/İstanbul, Türkiye",
+          "coords": [
+            41.001979999999996,
+            29.055084200000003
+          ],
+          "gid": "ChIJVVVVifrHyhQRE9tu7PItJCs",
+          "kind": "cafe",
+          "n": 1,
+          "status": "CLOSED_PERMANENTLY",
+          "source": "googles",
+          "match": "matched_google_exact_name",
+          "photos": [
+            "014"
+          ]
+        },
+        "candidates": [
+          {
+            "name": "McDonald's",
+            "address": "Acıbadem, Acıbadem Cd. No:128, 34718 Kadıköy/İstanbul, Türkiye",
+            "coords": [
+              41.0031776,
+              29.044073099999995
+            ],
+            "gid": "ChIJQ5fcZwi4yhQRz7A43yQtrrQ",
+            "kind": "fast_food_restaurant",
+            "n": 8,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "McDonald's",
+            "address": "Acıbadem, Çeçen Sok. No:25, 34660 Üsküdar/İstanbul, Türkiye",
+            "coords": [
+              41.0008597,
+              29.0549358
+            ],
+            "gid": "ChIJmbaEe_rHyhQRXu4rlqTRy6g",
+            "kind": "fast_food_restaurant",
+            "n": 7,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Mc Donalds",
+            "address": "Ünalan, 34700 Üsküdar/İstanbul, Türkiye",
+            "coords": [
+              41.0044195,
+              29.071386
+            ],
+            "gid": "ChIJv6oUZR3HyhQRYXt-Q-ICvlU",
+            "kind": "fast_food_restaurant",
+            "n": 4,
+            "status": "OPERATIONAL"
+          }
+        ],
+        "photoCount": 0,
+        "inputCount": 0
+      }
+    ],
+    "decisions": [
+      {
+        "answer": "Yes",
+        "score": null
+      },
+      {
+        "answer": "Yes",
+        "score": null
+      }
+    ],
+    "sharedInputs": [],
+    "sharedInputCount": 0
+  },
+  {
+    "id": "39",
+    "final_answer": "Yes",
+    "audited_status": "2",
+    "mode": "multimodal",
+    "distance": 60.047662595482905,
+    "pair": "google_truth_pair",
+    "sharedCount": 0,
+    "sides": [
+      {
+        "name": "دنهيل",
+        "address": "H4CF+2X8، طريق الملك عبدالعزيز الفرعي، الشاطئ، جدة 23414، السعودية",
+        "coords": [
+          21.5700369,
+          39.1249645
+        ],
+        "type": "Shopping / Apparel and Accessories / Clothing Store",
+        "sources": [
+          "google_api"
+        ],
+        "gid": "ChIJm9kMncTawxURTP_3324bRb8",
+        "photos": [
+          "015",
+          "021",
+          "019",
+          "022",
+          "023",
+          "024",
+          "020"
+        ],
+        "inputs": [
+          "015",
+          "016",
+          "017",
+          "018",
+          "019",
+          "020",
+          "021"
+        ],
+        "selected": {
+          "name": "Dunhill",
+          "address": "H4CF+2X8, King Abdulaziz Branch Rd, Ash Shati, Jeddah 23414, Saudi Arabia",
+          "coords": [
+            21.570036899999998,
+            39.1249645
+          ],
+          "gid": "ChIJm9kMncTawxURTP_3324bRb8",
+          "kind": "clothing_store",
+          "n": 7,
+          "status": "CLOSED_PERMANENTLY",
+          "source": "googles",
+          "match": "matched_google_source_id",
+          "photos": [
+            "015",
+            "016",
+            "017",
+            "018",
+            "019",
+            "020",
+            "021"
+          ]
+        },
+        "candidates": [
+          {
+            "name": "dunhill- The Dubai Mall",
+            "address": "Fashion Avenue - Ground Floor - Financial Ctr St - Burj Khalifa - Downtown Dubai - Dubai - United Arab Emirates",
+            "coords": [
+              25.1988322,
+              55.276536799999995
+            ],
+            "gid": "ChIJte4V1ydoXz4RQajaKi15myM",
+            "kind": "clothing_store",
+            "n": 8,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Dunhill",
+            "address": "H4CF+2X8, King Abdulaziz Branch Rd, Ash Shati, Jeddah 23414, Saudi Arabia",
+            "coords": [
+              21.570036899999998,
+              39.1249645
+            ],
+            "gid": "ChIJm9kMncTawxURTP_3324bRb8",
+            "kind": "clothing_store",
+            "n": 7,
+            "status": "CLOSED_PERMANENTLY"
+          }
+        ],
+        "photoCount": 7,
+        "inputCount": 7
+      },
+      {
+        "name": "Dunhill London",
+        "address": "3634 طريق الملك عبدالعزيز، الشاطئ، جدة 23414، السعودية",
+        "coords": [
+          21.569597,
+          39.125301
+        ],
+        "type": "Shopping / Apparel and Accessories / Clothing Store",
+        "sources": [
+          "google_api"
+        ],
+        "gid": "",
+        "photos": [],
+        "inputs": [],
+        "selected": {
+          "name": "Dunhill London",
+          "address": "3634 King Abdul Aziz Rd, Ash Shati, Jeddah 23414, Saudi Arabia",
+          "coords": [
+            21.5695965,
+            39.125301
+          ],
+          "gid": "ChIJSbTchMTawxURHJ_CugqJLhc",
+          "kind": "clothing_store",
+          "n": 0,
+          "status": "CLOSED_PERMANENTLY",
+          "source": "corr_googles",
+          "match": "matched_google_source_id",
+          "photos": []
+        },
+        "candidates": [
+          {
+            "name": "Bourdon House - Dunhill",
+            "address": "Bourdon House, 2 Davies St, London W1K 3DJ, UK",
+            "coords": [
+              51.5108897,
+              -0.1470665
+            ],
+            "gid": "ChIJpVpnDCwFdkgRNStgAlLn7AY",
+            "kind": "clothing_store",
+            "n": 6,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "بانافع للعطور",
+            "address": "F5PJ+6R5, Historic Jeddah, Jeddah 22233, Saudi Arabia",
+            "coords": [
+              21.48534,
+              39.1824778
+            ],
+            "gid": "ChIJFViytk7PwxURQIAoiIB1dZg",
+            "kind": "clothing_store",
+            "n": 6,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Dunhill London",
+            "address": "3634 King Abdul Aziz Rd, Ash Shati, Jeddah 23414, Saudi Arabia",
+            "coords": [
+              21.5695965,
+              39.125301
+            ],
+            "gid": "ChIJSbTchMTawxURHJ_CugqJLhc",
+            "kind": "clothing_store",
+            "n": 0,
+            "status": "CLOSED_PERMANENTLY"
+          }
+        ],
+        "photoCount": 0,
+        "inputCount": 0
+      }
+    ],
+    "decisions": [
+      {
+        "answer": "Yes",
+        "score": 0.7388838245544079
+      },
+      {
+        "answer": "Yes",
+        "score": 0.7859401778424275
+      }
+    ],
+    "sharedInputs": [],
+    "sharedInputCount": 0
+  },
+  {
+    "id": "53",
+    "final_answer": "No",
+    "audited_status": "1",
+    "mode": "multimodal",
+    "distance": 14.000328973303661,
+    "pair": "google_truth_pair",
+    "sharedCount": 0,
+    "sides": [
+      {
+        "name": "Valérie Marti",
+        "address": "Pl. de Saint-Gervais 1, 1201 Genève, Schweiz",
+        "coords": [
+          46.205784,
+          6.1424028
+        ],
+        "type": "",
+        "sources": [
+          "google_api"
+        ],
+        "gid": "ChIJPyiLu8x6jEcRYmn2My4O55A",
+        "photos": [
+          "026"
+        ],
+        "inputs": [
+          "025"
+        ],
+        "selected": {
+          "name": "Valérie Marti",
+          "address": "Pl. de Saint-Gervais 1, 1201 Genève, Switzerland",
+          "coords": [
+            46.205784,
+            6.1424028
+          ],
+          "gid": "ChIJPyiLu8x6jEcRYmn2My4O55A",
+          "kind": "finance",
+          "n": 1,
+          "status": "OPERATIONAL",
+          "source": "googles",
+          "match": "matched_google_source_id",
+          "photos": [
+            "025"
+          ]
+        },
+        "candidates": [
+          {
+            "name": "Valérie Marti",
+            "address": "Pl. de Saint-Gervais 1, 1201 Genève, Switzerland",
+            "coords": [
+              46.205784,
+              6.1424028
+            ],
+            "gid": "ChIJPyiLu8x6jEcRYmn2My4O55A",
+            "kind": "finance",
+            "n": 1,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Etude Me Valérie Carla MARTI",
+            "address": "Pl. de Saint-Gervais 1, 1201 Genève, Switzerland",
+            "coords": [
+              46.2056393,
+              6.1413692
+            ],
+            "gid": "ChIJL_UX0cx6jEcR2lBQYwr0rbI",
+            "kind": "finance",
+            "n": 7,
+            "status": "OPERATIONAL"
+          }
+        ],
+        "photoCount": 1,
+        "inputCount": 1
+      },
+      {
+        "name": "Marti Valérie Carla",
+        "address": "Place de Saint-Gervais 1, 1201 Genève, Switzerland",
+        "coords": [
+          46.20587,
+          6.14227
+        ],
+        "type": "",
+        "sources": [
+          "overture"
+        ],
+        "gid": "",
+        "photos": [],
+        "inputs": [
+          "027"
+        ],
+        "selected": {
+          "name": "Valérie Carla Marti",
+          "address": "Rte de Florissant 12, 1206 Genève, Switzerland",
+          "coords": [
+            46.1960617,
+            6.1552910999999995
+          ],
+          "gid": "ChIJkSaJd3l7jEcRgMIMOeiE9Mg",
+          "kind": "finance",
+          "n": 1,
+          "status": "OPERATIONAL",
+          "source": "corr_googles",
+          "match": "matched_google_exact_name",
+          "photos": [
+            "027"
+          ]
+        },
+        "candidates": [
+          {
+            "name": "Valérie Marti",
+            "address": "Pl. de Saint-Gervais 1, 1201 Genève, Switzerland",
+            "coords": [
+              46.205784,
+              6.1424028
+            ],
+            "gid": "ChIJPyiLu8x6jEcRYmn2My4O55A",
+            "kind": "finance",
+            "n": 1,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Etude Me Valérie Carla MARTI",
+            "address": "Pl. de Saint-Gervais 1, 1201 Genève, Switzerland",
+            "coords": [
+              46.2056393,
+              6.1413692
+            ],
+            "gid": "ChIJL_UX0cx6jEcR2lBQYwr0rbI",
+            "kind": "finance",
+            "n": 7,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Valérie Carla Marti",
+            "address": "Rte de Florissant 12, 1206 Genève, Switzerland",
+            "coords": [
+              46.1960617,
+              6.1552910999999995
+            ],
+            "gid": "ChIJkSaJd3l7jEcRgMIMOeiE9Mg",
+            "kind": "finance",
+            "n": 1,
+            "status": "OPERATIONAL"
+          }
+        ],
+        "photoCount": 0,
+        "inputCount": 1
+      }
+    ],
+    "decisions": [
+      {
+        "answer": "No",
+        "score": 0.8742114912081016
+      },
+      {
+        "answer": "No",
+        "score": 0.7726093362957432
+      }
+    ],
+    "sharedInputs": [],
+    "sharedInputCount": 0
+  },
+  {
+    "id": "57",
+    "final_answer": "Yes",
+    "audited_status": "2",
+    "mode": "multimodal",
+    "distance": 10.065087332455095,
+    "pair": "original_pair",
+    "sharedCount": 0,
+    "sides": [
+      {
+        "name": "Anugerah Motor",
+        "address": "8WC8+47P, Jl. Raya Kutoarjo - Bruno, Wirun, Kec. Kutoarjo, Kabupaten Purworejo, Jawa Tengah 54212, Indonesia",
+        "coords": [
+          -7.6796613,
+          109.9156993
+        ],
+        "type": "Lifestyle services / Automotive Service / Automotive Repair",
+        "sources": [
+          "google_api"
+        ],
+        "gid": "ChIJW0PHmUTAei4Rl16JfsoQJXw",
+        "photos": [
+          "028"
+        ],
+        "inputs": [
+          "028"
+        ],
+        "selected": {
+          "name": "Anugerah Motor",
+          "address": "8WC8+47P, Jl. Raya Kutoarjo - Bruno, Wirun, Kec. Kutoarjo, Kabupaten Purworejo, Jawa Tengah 54212, Indonesia",
+          "coords": [
+            -7.679661299999999,
+            109.9156993
+          ],
+          "gid": "ChIJW0PHmUTAei4Rl16JfsoQJXw",
+          "kind": "car_repair",
+          "n": 1,
+          "status": "OPERATIONAL",
+          "source": "googles",
+          "match": "matched_google_source_id",
+          "photos": [
+            "028"
+          ]
+        },
+        "candidates": [
+          {
+            "name": "Anugerah Motor",
+            "address": "8WC8+47P, Jl. Raya Kutoarjo - Bruno, Wirun, Kec. Kutoarjo, Kabupaten Purworejo, Jawa Tengah 54212, Indonesia",
+            "coords": [
+              -7.679661299999999,
+              109.9156993
+            ],
+            "gid": "ChIJW0PHmUTAei4Rl16JfsoQJXw",
+            "kind": "car_repair",
+            "n": 1,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Bengkel Anugerah",
+            "address": "Jl. Ketawang No.Km. 3, Sawah, Pringgowijayan, Kec. Kutoarjo, Kabupaten Purworejo, Jawa Tengah 54212, Indonesia",
+            "coords": [
+              -7.756275400000001,
+              109.912728
+            ],
+            "gid": "ChIJ2xj15jfCei4RmG8FbEkZGwI",
+            "kind": "car_repair",
+            "n": 8,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "YAMAHA Anugrah Motor",
+            "address": "Jl. Pangeran Diponegoro No.172, Giri Rejo Barat, Kutoarjo, Kec. Kutoarjo, Kabupaten Purworejo, Jawa Tengah 54251, Indonesia",
+            "coords": [
+              -7.724017,
+              109.90495949999999
+            ],
+            "gid": "ChIJxWirvZvBei4Ri7vlcVXOvug",
+            "kind": "car_repair",
+            "n": 1,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Anugrah Motor Bruno",
+            "address": "FX28+X6C, Jl. Raya Kutoarjo - Bruno, Gumelem, Tegalsari, Kec. Bruno, Kabupaten Purworejo, Jawa Tengah 54261, Indonesia",
+            "coords": [
+              -7.5475691,
+              109.96552260000001
+            ],
+            "gid": "ChIJs7lUjj2Wei4RC02w6ajFcqY",
+            "kind": "car_repair",
+            "n": 1,
+            "status": "OPERATIONAL"
+          }
+        ],
+        "photoCount": 1,
+        "inputCount": 1
+      },
+      {
+        "name": "Motor Awigrah",
+        "address": "Kutoarjo, Purworejo, Jawa Tengah 54212, Indonesia",
+        "coords": [
+          -7.679745,
+          109.915734
+        ],
+        "type": "Lifestyle services / Automotive Service / Automotive Repair",
+        "sources": [
+          "grab"
+        ],
+        "gid": "",
+        "photos": [],
+        "inputs": [],
+        "selected": null,
+        "candidates": [
+          {
+            "name": "YAMAHA SUMBER BARU MOTOR KUTOARJO",
+            "address": "Jl. Letjen MT. Haryono, Serdo Barat, Kutoarjo, Kec. Kutoarjo, Kabupaten Purworejo, Jawa Tengah 54211, Indonesia",
+            "coords": [
+              -7.7223531,
+              109.9107095
+            ],
+            "gid": "ChIJhat9bDPBei4RZCbGfEPmc0Q",
+            "kind": "store",
+            "n": 6,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "INDAH MOTOR (kutoarjo)",
+            "address": "Jl. Pangeran Diponegoro No.149, Serdo Barat, Kutoarjo, Kec. Kutoarjo, Kabupaten Purworejo, Jawa Tengah 54212, Indonesia",
+            "coords": [
+              -7.7227289,
+              109.90961999999999
+            ],
+            "gid": "ChIJQxWNzRPBei4RSpD_dTiUusM",
+            "kind": "auto_parts_store",
+            "n": 6,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Teteg Jaya Sepeda Motor Kutoarjo",
+            "address": "Jl. Sawunggalih, Koplak, Semawung Daleman, Kec. Kutoarjo, Kabupaten Purworejo, Jawa Tengah 54212, Indonesia",
+            "coords": [
+              -7.7286527,
+              109.90976859999999
+            ],
+            "gid": "ChIJsXP1z4TBei4Rt_gFPyuvG-A",
+            "kind": "car_repair",
+            "n": 5,
+            "status": "OPERATIONAL"
+          }
+        ],
+        "photoCount": 0,
+        "inputCount": 0
+      }
+    ],
+    "decisions": [
+      {
+        "answer": "Yes",
+        "score": 0.7119796301850375
+      },
+      {
+        "answer": "Yes",
+        "score": 0.8450338172939145
+      }
+    ],
+    "sharedInputs": [],
+    "sharedInputCount": 0
+  },
+  {
+    "id": "61",
+    "final_answer": "No",
+    "audited_status": "1",
+    "mode": "multimodal",
+    "distance": 14.75669522108689,
+    "pair": "google_truth_pair",
+    "sharedCount": 0,
+    "sides": [
+      {
+        "name": "Es TEH & COKLAT \"CUN-CUN\"",
+        "address": "Jl. Gubeng Airlangga II No.9, RT.2/RW.2, Airlangga, Kec. Gubeng, Surabaya, Jawa Timur 60286, Indonesia",
+        "coords": [
+          -7.2722341,
+          112.7559814
+        ],
+        "type": "Food and Drink / Dessert Shop / Dessert Shop",
+        "sources": [
+          "google_api"
+        ],
+        "gid": "ChIJW7ZvFgD71y0RLhkFwvW4Q8Y",
+        "photos": [
+          "029",
+          "030"
+        ],
+        "inputs": [
+          "029",
+          "030"
+        ],
+        "selected": {
+          "name": "Es TEH & COKLAT \"CUN-CUN\"",
+          "address": "Jl. Gubeng Airlangga II No.9, RT.2/RW.2, Airlangga, Kec. Gubeng, Kota Surabaya, Jawa Timur 60286, Indonesia",
+          "coords": [
+            -7.2722340999999995,
+            112.7559814
+          ],
+          "gid": "ChIJW7ZvFgD71y0RLhkFwvW4Q8Y",
+          "kind": "dessert_shop",
+          "n": 2,
+          "status": "OPERATIONAL",
+          "source": "googles",
+          "match": "matched_google_source_id",
+          "photos": [
+            "029",
+            "030"
+          ]
+        },
+        "candidates": [
+          {
+            "name": "Es TEH & COKLAT \"CUN-CUN\"",
+            "address": "Jl. Gubeng Airlangga II No.9, RT.2/RW.2, Airlangga, Kec. Gubeng, Kota Surabaya, Jawa Timur 60286, Indonesia",
+            "coords": [
+              -7.2722340999999995,
+              112.7559814
+            ],
+            "gid": "ChIJW7ZvFgD71y0RLhkFwvW4Q8Y",
+            "kind": "dessert_shop",
+            "n": 2,
+            "status": "OPERATIONAL"
+          }
+        ],
+        "photoCount": 2,
+        "inputCount": 2
+      },
+      {
+        "name": "BANANA CUN CUN",
+        "address": "Jl. Gubeng Airlangga II No.9, Airlangga, Kec. Gubeng, Surabaya, Jawa Timur 60286, Indonesia",
+        "coords": [
+          -7.272306,
+          112.755869
+        ],
+        "type": "Food and Drink / Restaurant / Restaurants",
+        "sources": [
+          "google_api",
+          "gojek",
+          "algo_update",
+          "lpds_update"
+        ],
+        "gid": "",
+        "photos": [
+          "031",
+          "032",
+          "033"
+        ],
+        "inputs": [
+          "031",
+          "032",
+          "033"
+        ],
+        "selected": {
+          "name": "Banana cuncun",
+          "address": "Jl. Gubeng Airlangga II No.9, Airlangga, Kec. Gubeng, Kota Surabaya, Jawa Timur 60286, Indonesia",
+          "coords": [
+            -7.2723061,
+            112.75587039999999
+          ],
+          "gid": "ChIJ9boVXQD71y0R6_AjyQQzmjU",
+          "kind": "snack_bar",
+          "n": 3,
+          "status": "OPERATIONAL",
+          "source": "corr_googles",
+          "match": "matched_google_source_id",
+          "photos": [
+            "031",
+            "032",
+            "033"
+          ]
+        },
+        "candidates": [
+          {
+            "name": "Banana cuncun",
+            "address": "Jl. Gubeng Airlangga II No.9, Airlangga, Kec. Gubeng, Kota Surabaya, Jawa Timur 60286, Indonesia",
+            "coords": [
+              -7.2723061,
+              112.75587039999999
+            ],
+            "gid": "ChIJ9boVXQD71y0R6_AjyQQzmjU",
+            "kind": "snack_bar",
+            "n": 3,
+            "status": "OPERATIONAL"
+          }
+        ],
+        "photoCount": 3,
+        "inputCount": 3
+      }
+    ],
+    "decisions": [
+      {
+        "answer": "No",
+        "score": 0.7256600996066906
+      },
+      {
+        "answer": "No",
+        "score": 0.7256601176511364
+      }
+    ],
+    "sharedInputs": [],
+    "sharedInputCount": 0
+  },
+  {
+    "id": "63",
+    "final_answer": "Yes",
+    "audited_status": "2",
+    "mode": "static",
+    "distance": 548.9418104746821,
+    "pair": "google_truth_pair",
+    "sharedCount": 0,
+    "sides": [
+      {
+        "name": "Bara-Bara Jaya Toko",
+        "address": "Jl. Boto Lempangan No.11, Sawerigading, Kec. Ujung Pandang, Kota Makassar, Sulawesi Selatan 90115, Indonesia",
+        "coords": [
+          -5.1393079,
+          119.4109854
+        ],
+        "type": "Shopping / Shopping Area / Shopping Stores",
+        "sources": [
+          "google_api"
+        ],
+        "gid": "ChIJiYVXQawCvy0RUUEidoZFn5g",
+        "photos": [
+          "034"
+        ],
+        "inputs": [],
+        "selected": {
+          "name": "Bara-Bara Jaya Toko",
+          "address": "Jl. Botolempangan No.11, Sawerigading, Kec. Ujung Pandang, Kota Makassar, Sulawesi Selatan 90115, Indonesia",
+          "coords": [
+            -5.1393078999999995,
+            119.4109854
+          ],
+          "gid": "ChIJiYVXQawCvy0RUUEidoZFn5g",
+          "kind": "store",
+          "n": 1,
+          "status": "CLOSED_PERMANENTLY",
+          "source": "googles",
+          "match": "matched_google_source_id",
+          "photos": [
+            "034"
+          ]
+        },
+        "candidates": [
+          {
+            "name": "Bara-Bara Jaya Toko",
+            "address": "Jl. Botolempangan No.11, Sawerigading, Kec. Ujung Pandang, Kota Makassar, Sulawesi Selatan 90115, Indonesia",
+            "coords": [
+              -5.1393078999999995,
+              119.4109854
+            ],
+            "gid": "ChIJiYVXQawCvy0RUUEidoZFn5g",
+            "kind": "store",
+            "n": 1,
+            "status": "CLOSED_PERMANENTLY"
+          }
+        ],
+        "photoCount": 1,
+        "inputCount": 0
+      },
+      {
+        "name": "Bara-Bara Jaya Toko",
+        "address": "Jalan Sultan Hasanuddin 149, Ujung Pandang, Makassar, Sulawesi Selatan, Indonesia",
+        "coords": [
+          -5.1441,
+          119.41217
+        ],
+        "type": "",
+        "sources": [
+          "fsq"
+        ],
+        "gid": "",
+        "photos": [],
+        "inputs": [],
+        "selected": {
+          "name": "Bara-Bara Jaya Toko",
+          "address": "Jl. Botolempangan No.11, Sawerigading, Kec. Ujung Pandang, Kota Makassar, Sulawesi Selatan 90115, Indonesia",
+          "coords": [
+            -5.1393078999999995,
+            119.4109854
+          ],
+          "gid": "ChIJiYVXQawCvy0RUUEidoZFn5g",
+          "kind": "store",
+          "n": 1,
+          "status": "CLOSED_PERMANENTLY",
+          "source": "corr_googles",
+          "match": "matched_google_exact_name",
+          "photos": [
+            "034"
+          ]
+        },
+        "candidates": [
+          {
+            "name": "Bara-Bara Jaya Toko",
+            "address": "Jl. Botolempangan No.11, Sawerigading, Kec. Ujung Pandang, Kota Makassar, Sulawesi Selatan 90115, Indonesia",
+            "coords": [
+              -5.1393078999999995,
+              119.4109854
+            ],
+            "gid": "ChIJiYVXQawCvy0RUUEidoZFn5g",
+            "kind": "store",
+            "n": 1,
+            "status": "CLOSED_PERMANENTLY"
+          }
+        ],
+        "photoCount": 0,
+        "inputCount": 0
+      }
+    ],
+    "decisions": [
+      {
+        "answer": "Yes",
+        "score": null
+      },
+      {
+        "answer": "Yes",
+        "score": null
+      }
+    ],
+    "sharedInputs": [],
+    "sharedInputCount": 0
+  },
+  {
+    "id": "89",
+    "final_answer": "No",
+    "audited_status": "1",
+    "mode": "text",
+    "distance": 26643.243432452116,
+    "pair": "original_pair",
+    "sharedCount": 0,
+    "sides": [
+      {
+        "name": "Fourjays",
+        "address": "5JW9+J4, Maidstone ME17 3DY, UK",
+        "coords": [
+          51.1965913,
+          0.6177614
+        ],
+        "type": "Other / Other / Other",
+        "sources": [
+          "google_api"
+        ],
+        "gid": "ChIJS1G3j1Av30cRrAaGa4rF4rE",
+        "photos": [],
+        "inputs": [],
+        "selected": null,
+        "candidates": [
+          {
+            "name": "Four Jays",
+            "address": "Four Jays Group, Maidstone ME17 3DX, UK",
+            "coords": [
+              51.2020532,
+              0.6204448
+            ],
+            "gid": "ChIJoaclQxIv30cRhSYNEeHpZJU",
+            "kind": "manufacturer",
+            "n": 4,
+            "status": "OPERATIONAL"
+          }
+        ],
+        "photoCount": 0,
+        "inputCount": 0
+      },
+      {
+        "name": "Four Jays Group",
+        "address": "East Sutton Road, Headcorn, ME17 3, United Kingdom",
+        "coords": [
+          51.195755,
+          1
+        ],
+        "type": "",
+        "sources": [
+          "tomtom"
+        ],
+        "gid": "",
+        "photos": [],
+        "inputs": [],
+        "selected": null,
+        "candidates": [
+          {
+            "name": "Four Jays",
+            "address": "Four Jays Group, Maidstone ME17 3DX, UK",
+            "coords": [
+              51.2020532,
+              0.6204448
+            ],
+            "gid": "ChIJoaclQxIv30cRhSYNEeHpZJU",
+            "kind": "manufacturer",
+            "n": 4,
+            "status": "OPERATIONAL"
+          }
+        ],
+        "photoCount": 0,
+        "inputCount": 0
+      }
+    ],
+    "decisions": [
+      {
+        "answer": "No",
+        "score": 0.9241818114837274
+      },
+      {
+        "answer": "No",
+        "score": 0.8514667503624201
+      }
+    ],
+    "sharedInputs": [],
+    "sharedInputCount": 0
+  },
+  {
+    "id": "91",
+    "final_answer": "Yes",
+    "audited_status": "2",
+    "mode": "static",
+    "distance": 480.6177134409081,
+    "pair": "google_truth_pair",
+    "sharedCount": 0,
+    "sides": [
+      {
+        "name": "Autoservicio Alem",
+        "address": "Julián de Castro 1206, U9120 Puerto Madryn, Chubut, Argentina",
+        "coords": [
+          -42.787009,
+          -65.0603311
+        ],
+        "type": "Shopping / Food and Beverage Retail / Supermarket",
+        "sources": [
+          "google_api"
+        ],
+        "gid": "ChIJye0-w6w1Ar4Rj9GM0TXEoK8",
+        "photos": [
+          "035",
+          "036"
+        ],
+        "inputs": [],
+        "selected": {
+          "name": "Autoservicio Alem",
+          "address": "Julián de Castro 1206, U9120 Puerto Madryn, Chubut, Argentina",
+          "coords": [
+            -42.787009,
+            -65.0603311
+          ],
+          "gid": "ChIJye0-w6w1Ar4Rj9GM0TXEoK8",
+          "kind": "supermarket",
+          "n": 2,
+          "status": "CLOSED_PERMANENTLY",
+          "source": "googles",
+          "match": "matched_google_source_id",
+          "photos": [
+            "035",
+            "036"
+          ]
+        },
+        "candidates": [
+          {
+            "name": "Autoservicio Alem",
+            "address": "Julián de Castro 1206, U9120 Puerto Madryn, Chubut, Argentina",
+            "coords": [
+              -42.787009,
+              -65.0603311
+            ],
+            "gid": "ChIJye0-w6w1Ar4Rj9GM0TXEoK8",
+            "kind": "supermarket",
+            "n": 2,
+            "status": "CLOSED_PERMANENTLY"
+          }
+        ],
+        "photoCount": 2,
+        "inputCount": 0
+      },
+      {
+        "name": "Autoservicio Alem",
+        "address": "800 Calle Julián de Castro, Puerto Madryn, Argentina",
+        "coords": [
+          -42.783087,
+          -65.062802
+        ],
+        "type": "Shopping / Food and Beverage Retail / Supermarket",
+        "sources": [
+          "tomtom"
+        ],
+        "gid": "",
+        "photos": [],
+        "inputs": [],
+        "selected": {
+          "name": "Autoservicio Alem",
+          "address": "Julián de Castro 1206, U9120 Puerto Madryn, Chubut, Argentina",
+          "coords": [
+            -42.787009,
+            -65.0603311
+          ],
+          "gid": "ChIJye0-w6w1Ar4Rj9GM0TXEoK8",
+          "kind": "supermarket",
+          "n": 2,
+          "status": "CLOSED_PERMANENTLY",
+          "source": "corr_googles",
+          "match": "matched_google_exact_name",
+          "photos": [
+            "035",
+            "036"
+          ]
+        },
+        "candidates": [
+          {
+            "name": "Autoservicio Alem",
+            "address": "Julián de Castro 1206, U9120 Puerto Madryn, Chubut, Argentina",
+            "coords": [
+              -42.787009,
+              -65.0603311
+            ],
+            "gid": "ChIJye0-w6w1Ar4Rj9GM0TXEoK8",
+            "kind": "supermarket",
+            "n": 2,
+            "status": "CLOSED_PERMANENTLY"
+          }
+        ],
+        "photoCount": 0,
+        "inputCount": 0
+      }
+    ],
+    "decisions": [
+      {
+        "answer": "Yes",
+        "score": null
+      },
+      {
+        "answer": "Yes",
+        "score": null
+      }
+    ],
+    "sharedInputs": [],
+    "sharedInputCount": 0
+  },
+  {
+    "id": "108",
+    "final_answer": "No",
+    "audited_status": "1",
+    "mode": "multimodal",
+    "distance": 28.921270770171578,
+    "pair": "google_truth_pair",
+    "sharedCount": 0,
+    "sides": [
+      {
+        "name": "Stonefield Park",
+        "address": "Stone ST15 8JE, UK",
+        "coords": [
+          52.9066143,
+          -2.1492334
+        ],
+        "type": "Outdoors and attractions / Nature-based attraction / Parks",
+        "sources": [
+          "google_api"
+        ],
+        "gid": "ChIJVVWVu_FuekgRNqSMy3S9-Ak",
+        "photos": [
+          "037"
+        ],
+        "inputs": [
+          "037"
+        ],
+        "selected": {
+          "name": "Stonefield Park",
+          "address": "Stone ST15 8JE, UK",
+          "coords": [
+            52.9066143,
+            -2.1492334
+          ],
+          "gid": "ChIJVVWVu_FuekgRNqSMy3S9-Ak",
+          "kind": "park",
+          "n": 1,
+          "status": "OPERATIONAL",
+          "source": "googles",
+          "match": "matched_google_source_id",
+          "photos": [
+            "037"
+          ]
+        },
+        "candidates": [
+          {
+            "name": "Stonefield Park",
+            "address": "Stone ST15 8JE, UK",
+            "coords": [
+              52.9066143,
+              -2.1492334
+            ],
+            "gid": "ChIJVVWVu_FuekgRNqSMy3S9-Ak",
+            "kind": "park",
+            "n": 1,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Stonefield",
+            "address": "Stonefield, Stone ST15 8HY, UK",
+            "coords": [
+              52.911487,
+              -2.1461419999999998
+            ],
+            "gid": "ChIJ7UGFNuxuekgRjZyTLqi5cK0",
+            "kind": "",
+            "n": 0,
+            "status": ""
+          }
+        ],
+        "photoCount": 1,
+        "inputCount": 1
+      },
+      {
+        "name": "Stonefield Park",
+        "address": "Stone ST15, UK",
+        "coords": [
+          52.90637,
+          -2.149381
+        ],
+        "type": "Leisure / Sports Facilities / Tennis Court",
+        "sources": [
+          "tomtom",
+          "google_api"
+        ],
+        "gid": "",
+        "photos": [
+          "042",
+          "039",
+          "040",
+          "043"
+        ],
+        "inputs": [
+          "038",
+          "039",
+          "040",
+          "041"
+        ],
+        "selected": {
+          "name": "Stone",
+          "address": "Stone, UK",
+          "coords": [
+            52.9066143,
+            -2.1492334
+          ],
+          "gid": "ChIJKcvOu_FuekgRDPtMuBs6qj4",
+          "kind": "",
+          "n": 4,
+          "status": "",
+          "source": "corr_googles",
+          "match": "matched_google_source_id",
+          "photos": [
+            "038",
+            "039",
+            "040",
+            "041"
+          ]
+        },
+        "candidates": [
+          {
+            "name": "Stonefield Park",
+            "address": "Stone ST15 8JE, UK",
+            "coords": [
+              52.9066143,
+              -2.1492334
+            ],
+            "gid": "ChIJVVWVu_FuekgRNqSMy3S9-Ak",
+            "kind": "park",
+            "n": 1,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Stonefield",
+            "address": "Stonefield, Stone ST15 8HY, UK",
+            "coords": [
+              52.911487,
+              -2.1461419999999998
+            ],
+            "gid": "ChIJ7UGFNuxuekgRjZyTLqi5cK0",
+            "kind": "",
+            "n": 0,
+            "status": ""
+          },
+          {
+            "name": "Stone",
+            "address": "Stone, UK",
+            "coords": [
+              52.9066143,
+              -2.1492334
+            ],
+            "gid": "ChIJKcvOu_FuekgRDPtMuBs6qj4",
+            "kind": "",
+            "n": 4,
+            "status": ""
+          }
+        ],
+        "photoCount": 4,
+        "inputCount": 4
+      }
+    ],
+    "decisions": [
+      {
+        "answer": "No",
+        "score": 0.8990656613913087
+      },
+      {
+        "answer": "No",
+        "score": 0.8401635131891688
+      }
+    ],
+    "sharedInputs": [],
+    "sharedInputCount": 0
+  },
+  {
+    "id": "109",
+    "final_answer": "Yes",
+    "audited_status": "2",
+    "mode": "multimodal",
+    "distance": 30.643430202042133,
+    "pair": "google_truth_pair",
+    "sharedCount": 0,
+    "sides": [
+      {
+        "name": "のじま",
+        "address": "日本、〒781-1113 高知県土佐市甲原",
+        "coords": [
+          33.4853883,
+          133.3734381
+        ],
+        "type": "Other / Other / Other",
+        "sources": [
+          "google_api"
+        ],
+        "gid": "ChIJI_B0t3A5TjUR6Xfiud4UMgU",
+        "photos": [
+          "044"
+        ],
+        "inputs": [
+          "044"
+        ],
+        "selected": {
+          "name": "Nojima",
+          "address": "Kanbara, Tosa, Kochi 781-1113, Japan",
+          "coords": [
+            33.4853883,
+            133.3734381
+          ],
+          "gid": "ChIJI_B0t3A5TjUR6Xfiud4UMgU",
+          "kind": "point_of_interest",
+          "n": 1,
+          "status": "CLOSED_PERMANENTLY",
+          "source": "googles",
+          "match": "matched_google_source_id",
+          "photos": [
+            "044"
+          ]
+        },
+        "candidates": [
+          {
+            "name": "野島鮮魚店",
+            "address": "682-1 Kanbara, Tosa, Kochi 781-1113, Japan",
+            "coords": [
+              33.4856538,
+              133.3734029
+            ],
+            "gid": "ChIJnUvxsHA5TjURZDIasWii358",
+            "kind": "food_store",
+            "n": 6,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "食楽のじま家",
+            "address": "1-chōme-2-6 Sakuraichō, Kochi, 780-0821, Japan",
+            "coords": [
+              33.5609215,
+              133.5478119
+            ],
+            "gid": "ChIJFzupJEwZTjURbdsgTAHDssg",
+            "kind": "japanese_izakaya_restaurant",
+            "n": 1,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Nojima House のじまハウス",
+            "address": "683 Komatsuchō Shinyashiki, Saijo, Ehime 799-1101, Japan",
+            "coords": [
+              33.9011014,
+              133.114318
+            ],
+            "gid": "ChIJV1RsAwAtUDURMuRdeoybUnc",
+            "kind": "non_profit_organization",
+            "n": 8,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Suigei Sake Brewery, Tosa",
+            "address": "2001番地1 Kanbara, Tosa, Kochi 781-1113, Japan",
+            "coords": [
+              33.487015,
+              133.3625765
+            ],
+            "gid": "ChIJx47fkMM5TjURr66TqRxZbfA",
+            "kind": "",
+            "n": 7,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "ＮＯＪＩＭＡ",
+            "address": "Japan, 〒780-0842 Kochi, Ōtesuji, 1-chōme−4−２ 順子ビル３ ５階",
+            "coords": [
+              33.5616763,
+              133.54178299999998
+            ],
+            "gid": "ChIJNdIg3EkZTjUR1PVnsFH7pww",
+            "kind": "snack_bar",
+            "n": 1,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Nojima",
+            "address": "Kanbara, Tosa, Kochi 781-1113, Japan",
+            "coords": [
+              33.4853883,
+              133.3734381
+            ],
+            "gid": "ChIJI_B0t3A5TjUR6Xfiud4UMgU",
+            "kind": "point_of_interest",
+            "n": 1,
+            "status": "CLOSED_PERMANENTLY"
+          }
+        ],
+        "photoCount": 1,
+        "inputCount": 1
+      },
+      {
+        "name": "野島鮮魚店",
+        "address": "682-1 Kanbara, Tosa, Kochi 781-1113, Japan",
+        "coords": [
+          33.485663,
+          133.373413
+        ],
+        "type": "",
+        "sources": [
+          "google_api",
+          "tabelog",
+          "algo_update"
+        ],
+        "gid": "",
+        "photos": [
+          "045",
+          "046",
+          "051",
+          "052",
+          "049",
+          "053"
+        ],
+        "inputs": [
+          "045",
+          "046",
+          "047",
+          "048",
+          "049",
+          "050"
+        ],
+        "selected": {
+          "name": "野島鮮魚店",
+          "address": "682-1 Kanbara, Tosa, Kochi 781-1113, Japan",
+          "coords": [
+            33.4856538,
+            133.3734029
+          ],
+          "gid": "ChIJnUvxsHA5TjURZDIasWii358",
+          "kind": "food_store",
+          "n": 6,
+          "status": "OPERATIONAL",
+          "source": "corr_googles",
+          "match": "matched_google_source_id",
+          "photos": [
+            "045",
+            "046",
+            "047",
+            "048",
+            "049",
+            "050"
+          ]
+        },
+        "candidates": [
+          {
+            "name": "野島鮮魚店",
+            "address": "682-1 Kanbara, Tosa, Kochi 781-1113, Japan",
+            "coords": [
+              33.4856538,
+              133.3734029
+            ],
+            "gid": "ChIJnUvxsHA5TjURZDIasWii358",
+            "kind": "food_store",
+            "n": 6,
+            "status": "OPERATIONAL"
+          }
+        ],
+        "photoCount": 6,
+        "inputCount": 6
+      }
+    ],
+    "decisions": [
+      {
+        "answer": "Yes",
+        "score": 0.6073564074645466
+      },
+      {
+        "answer": "Yes",
+        "score": 0.6850460522328585
+      }
+    ],
+    "sharedInputs": [],
+    "sharedInputCount": 0
+  },
+  {
+    "id": "110",
+    "final_answer": "No",
+    "audited_status": "1",
+    "mode": "multimodal",
+    "distance": 193.44581732838066,
+    "pair": "google_truth_pair",
+    "sharedCount": 6,
+    "sides": [
+      {
+        "name": "Monchis Fresas con crema",
+        "address": "Calle Privada Del Comanche 3136, Ampliación, 32720 Loma Blanca, Chih., Mexico",
+        "coords": [
+          31.5907736,
+          -106.3080026
+        ],
+        "type": "Food and Drink / Dessert Shop / Ice Cream Shop",
+        "sources": [
+          "google_api"
+        ],
+        "gid": "ChIJ-3uBeQBp54YRZZ_VN9mkU_M",
+        "photos": [
+          "055",
+          "057",
+          "056",
+          "058"
+        ],
+        "inputs": [
+          "055",
+          "056",
+          "057",
+          "058"
+        ],
+        "selected": {
+          "name": "Monchis Fresas con crema",
+          "address": "Calle Privada Del Comanche 3136, Ampliación, 32720 Loma Blanca, Chih., Mexico",
+          "coords": [
+            31.5907736,
+            -106.3080026
+          ],
+          "gid": "ChIJ-3uBeQBp54YRZZ_VN9mkU_M",
+          "kind": "ice_cream_shop",
+          "n": 6,
+          "status": "CLOSED_PERMANENTLY",
+          "source": "googles",
+          "match": "matched_google_source_id",
+          "photos": [
+            "055",
+            "056",
+            "057",
+            "058"
+          ]
+        },
+        "candidates": [
+          {
+            "name": "Monchis Fresas con crema",
+            "address": "Calle Privada Del Comanche 3136, Ampliación, 32720 Loma Blanca, Chih., Mexico",
+            "coords": [
+              31.5907736,
+              -106.3080026
+            ],
+            "gid": "ChIJ-3uBeQBp54YRZZ_VN9mkU_M",
+            "kind": "ice_cream_shop",
+            "n": 6,
+            "status": "CLOSED_PERMANENTLY"
+          }
+        ],
+        "photoCount": 6,
+        "inputCount": 6
+      },
+      {
+        "name": "Monchis",
+        "address": "C. Rivera del Maple, 32599 Juárez, Chih., Mexico",
+        "coords": [
+          31.591735,
+          -106.309704
+        ],
+        "type": "Food and Drink / Dessert Shop / Ice Cream Shop",
+        "sources": [
+          "algo_update",
+          "google_api"
+        ],
+        "gid": "",
+        "photos": [
+          "055",
+          "057",
+          "056",
+          "058"
+        ],
+        "inputs": [
+          "061",
+          "063",
+          "064",
+          "065"
+        ],
+        "selected": {
+          "name": "Monchis",
+          "address": "Avenida Santa Juanita, Bayamón, 00956, Puerto Rico",
+          "coords": [
+            18.362745999999998,
+            -66.16218549999999
+          ],
+          "gid": "ChIJGVt3gb1BA4wR8f0vb5OeQNI",
+          "kind": "fast_food_restaurant",
+          "n": 6,
+          "status": "OPERATIONAL",
+          "source": "corr_googles",
+          "match": "matched_google_exact_name",
+          "photos": [
+            "061",
+            "063",
+            "064",
+            "065"
+          ]
+        },
+        "candidates": [
+          {
+            "name": "Burritos Los Monchis",
+            "address": "Blvrd Ing Bernardo Norzagaray S/N, Felipe Angeles, 32100 Juárez, Chih., Mexico",
+            "coords": [
+              31.765381200000004,
+              -106.51580790000001
+            ],
+            "gid": "ChIJy7tJpWFY54YRQND6PWAVDMg",
+            "kind": "burrito_restaurant",
+            "n": 8,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Monchis",
+            "address": "Avenida Santa Juanita, Bayamón, 00956, Puerto Rico",
+            "coords": [
+              18.362745999999998,
+              -66.16218549999999
+            ],
+            "gid": "ChIJGVt3gb1BA4wR8f0vb5OeQNI",
+            "kind": "fast_food_restaurant",
+            "n": 6,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Monchy's FastFood (Elizabeth)",
+            "address": "330 Morris Ave, Elizabeth, NJ 07208, USA",
+            "coords": [
+              40.6695099,
+              -74.2186777
+            ],
+            "gid": "ChIJOyXnp6qyw4kR8Nu8HoBdhuw",
+            "kind": "colombian_restaurant",
+            "n": 8,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "MONCHIS HOT DOGS",
+            "address": "Pino Seco 225, 32599 Juárez, Chih., Mexico",
+            "coords": [
+              31.6268905,
+              -106.36558579999999
+            ],
+            "gid": "ChIJORkXKgBn54YRjBZkqjeY4IY",
+            "kind": "fast_food_restaurant",
+            "n": 1,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "MunchiesLab",
+            "address": "C. Simona Barba 6045, Misiones San Miguel, 32519 Juárez, Chih., Mexico",
+            "coords": [
+              31.721483799999998,
+              -106.4320984
+            ],
+            "gid": "ChIJZxe8ntld54YRfmwllEiC5Cg",
+            "kind": "coffee_shop",
+            "n": 8,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Monchis Fresas con crema",
+            "address": "Calle Privada Del Comanche 3136, Ampliación, 32720 Loma Blanca, Chih., Mexico",
+            "coords": [
+              31.5907736,
+              -106.3080026
+            ],
+            "gid": "ChIJ-3uBeQBp54YRZZ_VN9mkU_M",
+            "kind": "ice_cream_shop",
+            "n": 6,
+            "status": "CLOSED_PERMANENTLY"
+          }
+        ],
+        "photoCount": 6,
+        "inputCount": 6
+      }
+    ],
+    "decisions": [
+      {
+        "answer": "No",
+        "score": 0.9920879416728698
+      },
+      {
+        "answer": "No",
+        "score": 0.9912632595712437
+      }
+    ],
+    "sharedInputs": [],
+    "sharedInputCount": 0
+  },
+  {
+    "id": "111",
+    "final_answer": "Yes",
+    "audited_status": "2",
+    "mode": "static",
+    "distance": 59.737582236147645,
+    "pair": "google_truth_pair",
+    "sharedCount": 0,
+    "sides": [
+      {
+        "name": "Huis Onder De Loep",
+        "address": "Langebuorren 26, 9051 BG Stiens, Nederland",
+        "coords": [
+          53.2599575,
+          5.7594913
+        ],
+        "type": "Shopping / Home and Living / Furniture And Home Store",
+        "sources": [
+          "google_api"
+        ],
+        "gid": "ChIJzcmfU-QDyUcRBx32kWdnv0E",
+        "photos": [
+          "066",
+          "067"
+        ],
+        "inputs": [],
+        "selected": {
+          "name": "Huis Onder De Loep",
+          "address": "Butenskilwei 36, 9051 LM Stiens, Netherlands",
+          "coords": [
+            53.2630645,
+            5.7508604
+          ],
+          "gid": "ChIJzcmfU-QDyUcRBx32kWdnv0E",
+          "kind": "home_goods_store",
+          "n": 2,
+          "status": "OPERATIONAL",
+          "source": "googles",
+          "match": "matched_google_source_id",
+          "photos": [
+            "067",
+            "066"
+          ]
+        },
+        "candidates": [
+          {
+            "name": "Huis Onder De Loep",
+            "address": "Butenskilwei 36, 9051 LM Stiens, Netherlands",
+            "coords": [
+              53.2630645,
+              5.7508604
+            ],
+            "gid": "ChIJzcmfU-QDyUcRBx32kWdnv0E",
+            "kind": "home_goods_store",
+            "n": 2,
+            "status": "OPERATIONAL"
+          }
+        ],
+        "photoCount": 2,
+        "inputCount": 0
+      },
+      {
+        "name": "Huis Onder De Loep",
+        "address": "Langebuorren 26, 9051 BG, Stiens, Nederland",
+        "coords": [
+          53.260486,
+          5.759651
+        ],
+        "type": "",
+        "sources": [
+          "tomtom"
+        ],
+        "gid": "",
+        "photos": [],
+        "inputs": [],
+        "selected": {
+          "name": "Huis Onder De Loep",
+          "address": "Butenskilwei 36, 9051 LM Stiens, Netherlands",
+          "coords": [
+            53.2630645,
+            5.7508604
+          ],
+          "gid": "ChIJzcmfU-QDyUcRBx32kWdnv0E",
+          "kind": "home_goods_store",
+          "n": 2,
+          "status": "OPERATIONAL",
+          "source": "corr_googles",
+          "match": "matched_google_exact_name",
+          "photos": [
+            "066",
+            "067"
+          ]
+        },
+        "candidates": [
+          {
+            "name": "Huis Onder De Loep",
+            "address": "Butenskilwei 36, 9051 LM Stiens, Netherlands",
+            "coords": [
+              53.2630645,
+              5.7508604
+            ],
+            "gid": "ChIJzcmfU-QDyUcRBx32kWdnv0E",
+            "kind": "home_goods_store",
+            "n": 2,
+            "status": "OPERATIONAL"
+          }
+        ],
+        "photoCount": 0,
+        "inputCount": 0
+      }
+    ],
+    "decisions": [
+      {
+        "answer": "Yes",
+        "score": null
+      },
+      {
+        "answer": "Yes",
+        "score": null
+      }
+    ],
+    "sharedInputs": [],
+    "sharedInputCount": 0
+  },
+  {
+    "id": "114",
+    "final_answer": "Yes",
+    "audited_status": "2",
+    "mode": "multimodal",
+    "distance": 0.03131181380690202,
+    "pair": "original_pair",
+    "sharedCount": 2,
+    "sides": [
+      {
+        "name": "ALASKA BIRD FARM CHANNEL",
+        "address": "444V+4G2, Jl. Dahlia Tempurejo, Tempurejo, Kec. Wates, Kabupaten Kediri, Jawa Timur 64174, Indonesia",
+        "coords": [
+          -7.8947198,
+          112.1437782
+        ],
+        "type": "",
+        "sources": [
+          "google_api"
+        ],
+        "gid": "ChIJ0Rb1QwD1eC4RVEhsFQLURa4",
+        "photos": [],
+        "inputs": [],
+        "selected": {
+          "name": "ALASKA BIRD FARM CHANNEL",
+          "address": "444V+4G2, Jl. Dahlia Tempurejo, Tempurejo, Kec. Wates, Kabupaten Kediri, Jawa Timur 64174, Indonesia",
+          "coords": [
+            -7.8947198,
+            112.14377820000001
+          ],
+          "gid": "ChIJ0Rb1QwD1eC4RVEhsFQLURa4",
+          "kind": "amusement_center",
+          "n": 2,
+          "status": "CLOSED_PERMANENTLY",
+          "source": "googles",
+          "match": "matched_google_source_id",
+          "photos": []
+        },
+        "candidates": [
+          {
+            "name": "ALASKA BIRD FARM CHANNEL",
+            "address": "444V+4G2, Jl. Dahlia Tempurejo, Tempurejo, Kec. Wates, Kabupaten Kediri, Jawa Timur 64174, Indonesia",
+            "coords": [
+              -7.8947198,
+              112.14377820000001
+            ],
+            "gid": "ChIJ0Rb1QwD1eC4RVEhsFQLURa4",
+            "kind": "amusement_center",
+            "n": 2,
+            "status": "CLOSED_PERMANENTLY"
+          },
+          {
+            "name": "Wisata Alam Alaska Tempurejo",
+            "address": "Unnamed Road, Tempurejo, Kec. Wates, Kabupaten Kediri, Jawa Timur 64174, Indonesia",
+            "coords": [
+              -7.8912157999999994,
+              112.147669
+            ],
+            "gid": "ChIJPeYctF31eC4RisEVYDx81mk",
+            "kind": "tourist_attraction",
+            "n": 4,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "ALEA BIRD FARM \"ABF\"",
+            "address": "desa pohsarang, 5X83+Q3H, RT.3/RW.1, Kedak, gang fortuna, Kec. Semen, Kabupaten Kediri, Jawa Timur 64112, Indonesia",
+            "coords": [
+              -7.8330694,
+              111.95273279999999
+            ],
+            "gid": "ChIJ1dwN8gdXeC4RzjYmIdDyjAg",
+            "kind": "ranch",
+            "n": 6,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "ALKIS CANARY BIRD FARM",
+            "address": "Jl. Dr. Saharjo Gg. IV B No.04, RT.09/RW.02, Campurejo, Kec. Mojoroto, Kota Kediri, Jawa Timur 64116, Indonesia",
+            "coords": [
+              -7.8241185,
+              111.9868597
+            ],
+            "gid": "ChIJqZum8hxXeC4RPGtxzGeftiU",
+            "kind": "ranch",
+            "n": 1,
+            "status": "OPERATIONAL"
+          }
+        ],
+        "photoCount": 2,
+        "inputCount": 2
+      },
+      {
+        "name": "ALASKA BIRD FRM",
+        "address": "444V4G2, Jl. Dahlia Tempurejo, Tempurejo, Kec. Wates, Kabupaten Kediri, Jawa Timur 64174, Indonesia",
+        "coords": [
+          -7.89472,
+          112.143778
+        ],
+        "type": "",
+        "sources": [
+          "google_api",
+          "algo_update"
+        ],
+        "gid": "",
+        "photos": [],
+        "inputs": [],
+        "selected": null,
+        "candidates": [
+          {
+            "name": "Bird Treatment & Learning Center",
+            "address": "15510 Old Seward Hwy, Anchorage, AK 99516, USA",
+            "coords": [
+              61.0802347,
+              -149.82101699999998
+            ],
+            "gid": "ChIJ303QM4mXyFYRNGljmxEKHio",
+            "kind": "association_or_organization",
+            "n": 1,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Alaska Bird Shop",
+            "address": "Jalan Tapen - Kabuh RT.1/RW.1, Gempol, Karang Pakis, Kec. Kabuh, Kabupaten Jombang, Jawa Timur 61455, Indonesia",
+            "coords": [
+              -7.4010921000000005,
+              112.22845439999999
+            ],
+            "gid": "ChIJI15gx2U9eC4R80XpHC1C-94",
+            "kind": "pet_store",
+            "n": 1,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Friends of Creamers Field at Creamer's Field Migratory Waterfowl Refuge",
+            "address": "1300 College Rd, Fairbanks, AK 99701, USA",
+            "coords": [
+              64.8633179,
+              -147.738081
+            ],
+            "gid": "ChIJuWFy0A9FMlERIR106C4nJ0I",
+            "kind": "wildlife_refuge",
+            "n": 4,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Wisata Alam Alaska Tempurejo",
+            "address": "Unnamed Road, Tempurejo, Kec. Wates, Kabupaten Kediri, Jawa Timur 64174, Indonesia",
+            "coords": [
+              -7.8912157999999994,
+              112.147669
+            ],
+            "gid": "ChIJPeYctF31eC4RisEVYDx81mk",
+            "kind": "tourist_attraction",
+            "n": 4,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "ALASKA BIRD FARM CHANNEL",
+            "address": "444V+4G2, Jl. Dahlia Tempurejo, Tempurejo, Kec. Wates, Kabupaten Kediri, Jawa Timur 64174, Indonesia",
+            "coords": [
+              -7.8947198,
+              112.14377820000001
+            ],
+            "gid": "ChIJ0Rb1QwD1eC4RVEhsFQLURa4",
+            "kind": "amusement_center",
+            "n": 2,
+            "status": "CLOSED_PERMANENTLY"
+          }
+        ],
+        "photoCount": 2,
+        "inputCount": 2
+      }
+    ],
+    "decisions": [
+      {
+        "answer": "Yes",
+        "score": 0.9038427902320524
+      },
+      {
+        "answer": "Yes",
+        "score": 0.8941390062289309
+      }
+    ],
+    "sharedInputs": [],
+    "sharedInputCount": 2
+  },
+  {
+    "id": "118",
+    "final_answer": "No",
+    "audited_status": "1",
+    "mode": "multimodal",
+    "distance": 159.84735622500344,
+    "pair": "google_truth_pair",
+    "sharedCount": 0,
+    "sides": [
+      {
+        "name": "Dwi Tunggal",
+        "address": "Jl. DR. Radjiman No.21, Gajahan, Kec. Ps. Kliwon, Kota Surakarta, Jawa Tengah 57155, Indonesia",
+        "coords": [
+          -7.5750022,
+          110.8253556
+        ],
+        "type": "Other / Other / Other",
+        "sources": [
+          "google_api"
+        ],
+        "gid": "ChIJV_aLhWYWei4RV1ow235ZhOE",
+        "photos": [
+          "070"
+        ],
+        "inputs": [
+          "070"
+        ],
+        "selected": {
+          "name": "Dwi Tunggal",
+          "address": "Jl. DR. Radjiman No.21, Gajahan, Kec. Ps. Kliwon, Kota Surakarta, Jawa Tengah 57155, Indonesia",
+          "coords": [
+            -7.5750022,
+            110.8253556
+          ],
+          "gid": "ChIJV_aLhWYWei4RV1ow235ZhOE",
+          "kind": "store",
+          "n": 1,
+          "status": "CLOSED_PERMANENTLY",
+          "source": "googles",
+          "match": "matched_google_source_id",
+          "photos": [
+            "070"
+          ]
+        },
+        "candidates": [
+          {
+            "name": "Dwi Tunggal Motor, Solo",
+            "address": "Jl. Jend. Urip Sumoharjo No.101, Purwodiningratan, Kec. Jebres, Kota Surakarta, Jawa Tengah 57129, Indonesia",
+            "coords": [
+              -7.564893499999999,
+              110.83401289999999
+            ],
+            "gid": "ChIJYWQSAvUWei4RaXkNip2GJV4",
+            "kind": "auto_parts_store",
+            "n": 2,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Dwi Tunggal",
+            "address": "CRPP+CJV, Jl. Purwopuran Gg. 1, Purwodiningratan, Kec. Jebres, Kota Surakarta, Jawa Tengah 57128, Indonesia",
+            "coords": [
+              -7.5638841999999995,
+              110.8365434
+            ],
+            "gid": "ChIJrVewDPQWei4RrAbPU5A1Lxo",
+            "kind": "grocery_store",
+            "n": 2,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Dwi Tunggal",
+            "address": "Jl. Bhayangkara No.5, Sriwedari, Kec. Laweyan, Kota Surakarta, Jawa Tengah 57141, Indonesia",
+            "coords": [
+              -7.5698366,
+              110.8107289
+            ],
+            "gid": "ChIJR6ZnUX4Wei4R2H31jFEwHQQ",
+            "kind": "auto_parts_store",
+            "n": 1,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Dwi Tunggal",
+            "address": "Jl. DR. Radjiman No.21, Gajahan, Kec. Ps. Kliwon, Kota Surakarta, Jawa Tengah 57155, Indonesia",
+            "coords": [
+              -7.5750022,
+              110.8253556
+            ],
+            "gid": "ChIJV_aLhWYWei4RV1ow235ZhOE",
+            "kind": "store",
+            "n": 1,
+            "status": "CLOSED_PERMANENTLY"
+          }
+        ],
+        "photoCount": 1,
+        "inputCount": 1
+      },
+      {
+        "name": "Dwi Tunggal Toko",
+        "address": "Psr Klewer Bl H/16, Pasarkliwon, Surakarta, Jawa Tengah, Indonesia",
+        "coords": [
+          -7.57554,
+          110.8267
+        ],
+        "type": "Shopping / Apparel and Accessories / Clothing Store",
+        "sources": [
+          "fsq"
+        ],
+        "gid": "",
+        "photos": [],
+        "inputs": [
+          "071"
+        ],
+        "selected": {
+          "name": "Dwi Tunggal Toko",
+          "address": "Psr Klewer Bl H/16, Gajahan, Pasar Kliwon, Surakarta City, Central Java 57155, Indonesia",
+          "coords": [
+            -7.5753702,
+            110.8267448
+          ],
+          "gid": "ChIJK04GimYWei4RJRXQtNHP8yE",
+          "kind": "clothing_store",
+          "n": 1,
+          "status": "CLOSED_PERMANENTLY",
+          "source": "corr_googles",
+          "match": "matched_google_exact_name",
+          "photos": [
+            "071"
+          ]
+        },
+        "candidates": [
+          {
+            "name": "Dwi Tunggal Motor, Solo",
+            "address": "Jl. Jend. Urip Sumoharjo No.101, Purwodiningratan, Kec. Jebres, Kota Surakarta, Jawa Tengah 57129, Indonesia",
+            "coords": [
+              -7.564893499999999,
+              110.83401289999999
+            ],
+            "gid": "ChIJYWQSAvUWei4RaXkNip2GJV4",
+            "kind": "auto_parts_store",
+            "n": 2,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Dwi Tunggal",
+            "address": "CRPP+CJV, Jl. Purwopuran Gg. 1, Purwodiningratan, Kec. Jebres, Kota Surakarta, Jawa Tengah 57128, Indonesia",
+            "coords": [
+              -7.5638841999999995,
+              110.8365434
+            ],
+            "gid": "ChIJrVewDPQWei4RrAbPU5A1Lxo",
+            "kind": "grocery_store",
+            "n": 2,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Dwi Tunggal Toko",
+            "address": "Psr Klewer Bl H/16, Gajahan, Pasar Kliwon, Surakarta City, Central Java 57155, Indonesia",
+            "coords": [
+              -7.5753702,
+              110.8267448
+            ],
+            "gid": "ChIJK04GimYWei4RJRXQtNHP8yE",
+            "kind": "clothing_store",
+            "n": 1,
+            "status": "CLOSED_PERMANENTLY"
+          }
+        ],
+        "photoCount": 0,
+        "inputCount": 1
+      }
+    ],
+    "decisions": [
+      {
+        "answer": "No",
+        "score": 0.9383824238274653
+      },
+      {
+        "answer": "No",
+        "score": 0.8437914757205066
+      }
+    ],
+    "sharedInputs": [],
+    "sharedInputCount": 0
+  },
+  {
+    "id": "125",
+    "final_answer": "No",
+    "audited_status": "1",
+    "mode": "multimodal",
+    "distance": 24.98632966388869,
+    "pair": "original_pair",
+    "sharedCount": 0,
+    "sides": [
+      {
+        "name": "Josef Kurta",
+        "address": "Inzenhof 10, 7540 Inzenhof, Austria",
+        "coords": [
+          47.0125529,
+          16.3169131
+        ],
+        "type": "Food and Drink / Restaurant / Restaurants",
+        "sources": [
+          "google_api"
+        ],
+        "gid": "ChIJ60UmaJHdbkcRyrU4EyIFn_M",
+        "photos": [
+          "072"
+        ],
+        "inputs": [
+          "072"
+        ],
+        "selected": {
+          "name": "Josef Kurta",
+          "address": "Inzenhof 10, 7540 Inzenhof, Austria",
+          "coords": [
+            47.012552899999996,
+            16.3169131
+          ],
+          "gid": "ChIJ60UmaJHdbkcRyrU4EyIFn_M",
+          "kind": "restaurant",
+          "n": 1,
+          "status": "CLOSED_PERMANENTLY",
+          "source": "googles",
+          "match": "matched_google_source_id",
+          "photos": [
+            "072"
+          ]
+        },
+        "candidates": [
+          {
+            "name": "Restaurant KURTA Gritsch",
+            "address": "Hauptstraße 16, 8383 Gritsch, Austria",
+            "coords": [
+              46.9238412,
+              16.0964259
+            ],
+            "gid": "ChIJH9n7K5cdb0cRuM1oNTt9YzA",
+            "kind": "restaurant",
+            "n": 8,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Josef Kurta",
+            "address": "Inzenhof 10, 7540 Inzenhof, Austria",
+            "coords": [
+              47.012552899999996,
+              16.3169131
+            ],
+            "gid": "ChIJ60UmaJHdbkcRyrU4EyIFn_M",
+            "kind": "restaurant",
+            "n": 1,
+            "status": "CLOSED_PERMANENTLY"
+          }
+        ],
+        "photoCount": 1,
+        "inputCount": 1
+      },
+      {
+        "name": "Kurta",
+        "address": "Inzenhof 10, 7540, Inzenhof, Österreich",
+        "coords": [
+          47.01234,
+          16.316808
+        ],
+        "type": "Shopping / Retail and Lifestyle Stores / Newsagent",
+        "sources": [
+          "tomtom"
+        ],
+        "gid": "",
+        "photos": [],
+        "inputs": [],
+        "selected": null,
+        "candidates": [
+          {
+            "name": "Restaurant KURTA Gritsch",
+            "address": "Hauptstraße 16, 8383 Gritsch, Austria",
+            "coords": [
+              46.9238412,
+              16.0964259
+            ],
+            "gid": "ChIJH9n7K5cdb0cRuM1oNTt9YzA",
+            "kind": "restaurant",
+            "n": 8,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Erich Kurta",
+            "address": "Hauptstraße 3, 7545 Neustift bei Güssing, Austria",
+            "coords": [
+              47.0293907,
+              16.2686671
+            ],
+            "gid": "ChIJA-hy1xrnbkcRrXybyHredG8",
+            "kind": "manufacturer",
+            "n": 2,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Kurta Kocsma Vendéglő",
+            "address": "Solt, Kecskeméti út 72, 6320 Hungary",
+            "coords": [
+              46.79821,
+              19.0362824
+            ],
+            "gid": "ChIJcbhy4KE4QkcRxe6NpdGDst0",
+            "kind": "fast_food_restaurant",
+            "n": 8,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Josef Kurta",
+            "address": "Inzenhof 10, 7540 Inzenhof, Austria",
+            "coords": [
+              47.012552899999996,
+              16.3169131
+            ],
+            "gid": "ChIJ60UmaJHdbkcRyrU4EyIFn_M",
+            "kind": "restaurant",
+            "n": 1,
+            "status": "CLOSED_PERMANENTLY"
+          }
+        ],
+        "photoCount": 0,
+        "inputCount": 0
+      }
+    ],
+    "decisions": [
+      {
+        "answer": "No",
+        "score": 0.9713807824145486
+      },
+      {
+        "answer": "No",
+        "score": 0.6688575402210196
+      }
+    ],
+    "sharedInputs": [],
+    "sharedInputCount": 0
+  },
+  {
+    "id": "128",
+    "final_answer": "No",
+    "audited_status": "1",
+    "mode": "multimodal",
+    "distance": 100.59478274357033,
+    "pair": "google_truth_pair",
+    "sharedCount": 0,
+    "sides": [
+      {
+        "name": "Western Union",
+        "address": "Calle 39 Ote 1407, Zona Sin Asignación de Nombre de Col 50, Col. Anzures, 72530 Heroica Puebla de Zaragoza, Pue., México",
+        "coords": [
+          19.0232834,
+          -98.1972495
+        ],
+        "type": "",
+        "sources": [
+          "google_api"
+        ],
+        "gid": "ChIJ_6tQ5_DBz4URvblYYGZqJ9A",
+        "photos": [
+          "073"
+        ],
+        "inputs": [
+          "073"
+        ],
+        "selected": {
+          "name": "Western Union",
+          "address": "Calle 39 Ote 1407, Zona Sin Asignación de Nombre de Col 50, Col. Anzures, 72530 Heroica Puebla de Zaragoza, Pue., Mexico",
+          "coords": [
+            19.023283400000004,
+            -98.1972495
+          ],
+          "gid": "ChIJ_6tQ5_DBz4URvblYYGZqJ9A",
+          "kind": "finance",
+          "n": 1,
+          "status": "OPERATIONAL",
+          "source": "googles",
+          "match": "matched_google_source_id",
+          "photos": [
+            "073"
+          ]
+        },
+        "candidates": [
+          {
+            "name": "Western Union",
+            "address": "Blvd. Héroes del 5 de Mayo 3510-Local 67, Centro Comercial Plaza Dorada, 72530 Heroica Puebla de Zaragoza, Pue., Mexico",
+            "coords": [
+              19.027612299999998,
+              -98.20250270000001
+            ],
+            "gid": "ChIJ9Yr-027Bz4URNDLkkT8VYws",
+            "kind": "finance",
+            "n": 1,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Western Union",
+            "address": "Blvrd Gral Guadalupe Victoria 2017, Villa Carmel, 72567 Heroica Puebla de Zaragoza, Pue., Mexico",
+            "coords": [
+              19.0174384,
+              -98.1956639
+            ],
+            "gid": "ChIJcbXgBCjBz4UR982D4pISjrU",
+            "kind": "finance",
+            "n": 1,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Western Union",
+            "address": "Blvrd 14 Sur 4333, Anzures, 72530 Heroica Puebla de Zaragoza, Pue., Mexico",
+            "coords": [
+              19.02086,
+              -98.1995451
+            ],
+            "gid": "ChIJRZ6NF_fBz4URRo47bEUgjH4",
+            "kind": "finance",
+            "n": 1,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Western Union",
+            "address": "Calle 39 Ote 1407, Zona Sin Asignación de Nombre de Col 50, Col. Anzures, 72530 Heroica Puebla de Zaragoza, Pue., Mexico",
+            "coords": [
+              19.023283400000004,
+              -98.1972495
+            ],
+            "gid": "ChIJ_6tQ5_DBz4URvblYYGZqJ9A",
+            "kind": "finance",
+            "n": 1,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Western Union",
+            "address": "Blvd. Héroes del 5 de Mayo 3742, Anzures, 72530 Heroica Puebla de Zaragoza, Pue., Mexico",
+            "coords": [
+              19.0266803,
+              -98.20480909999999
+            ],
+            "gid": "ChIJwxBOjNLBz4URiaPJe77H-qY",
+            "kind": "finance",
+            "n": 1,
+            "status": "OPERATIONAL"
+          }
+        ],
+        "photoCount": 1,
+        "inputCount": 1
+      },
+      {
+        "name": "Western Union",
+        "address": "Calle 39 Ote 1610, Residencial Puebla, 72330 Heroica Puebla de Zaragoza, Pue., México",
+        "coords": [
+          19.02369,
+          -98.196395
+        ],
+        "type": "",
+        "sources": [
+          "google_api"
+        ],
+        "gid": "",
+        "photos": [
+          "074"
+        ],
+        "inputs": [
+          "074"
+        ],
+        "selected": {
+          "name": "Western Union",
+          "address": "Calle 39 Ote 1610, Residencial Puebla, 72330 Heroica Puebla de Zaragoza, Pue., Mexico",
+          "coords": [
+            19.02369,
+            -98.1963953
+          ],
+          "gid": "ChIJ5bPYNMvBz4URnXrX84IACCQ",
+          "kind": "finance",
+          "n": 1,
+          "status": "OPERATIONAL",
+          "source": "corr_googles",
+          "match": "matched_google_source_id",
+          "photos": [
+            "074"
+          ]
+        },
+        "candidates": [
+          {
+            "name": "Western Union",
+            "address": "Blvd. Héroes del 5 de Mayo 3510-Local 67, Centro Comercial Plaza Dorada, 72530 Heroica Puebla de Zaragoza, Pue., Mexico",
+            "coords": [
+              19.027612299999998,
+              -98.20250270000001
+            ],
+            "gid": "ChIJ9Yr-027Bz4URNDLkkT8VYws",
+            "kind": "finance",
+            "n": 1,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Western Union",
+            "address": "Av. 25 Ote. 1417, Bella Vista, 72500 Heroica Puebla de Zaragoza, Pue., Mexico",
+            "coords": [
+              19.0299865,
+              -98.19434129999999
+            ],
+            "gid": "ChIJP0NcU5jBz4URhqZUPGvBWbo",
+            "kind": "finance",
+            "n": 1,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Western Union",
+            "address": "Blvrd Gral Guadalupe Victoria 2017, Villa Carmel, 72567 Heroica Puebla de Zaragoza, Pue., Mexico",
+            "coords": [
+              19.0174384,
+              -98.1956639
+            ],
+            "gid": "ChIJcbXgBCjBz4UR982D4pISjrU",
+            "kind": "finance",
+            "n": 1,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Western Union",
+            "address": "Calle 39 Ote 1610, Residencial Puebla, 72330 Heroica Puebla de Zaragoza, Pue., Mexico",
+            "coords": [
+              19.02369,
+              -98.1963953
+            ],
+            "gid": "ChIJ5bPYNMvBz4URnXrX84IACCQ",
+            "kind": "finance",
+            "n": 1,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Western Union",
+            "address": "Humboldt 301, Humboldt Nte., 72370 Heroica Puebla de Zaragoza, Pue., Mexico",
+            "coords": [
+              19.0442867,
+              -98.1745668
+            ],
+            "gid": "ChIJubLN-6bBz4UROn9Xv-p-b-8",
+            "kind": "finance",
+            "n": 1,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Western Union",
+            "address": "Av. 12 Ote. 3243, El Cristo, 72370 Heroica Puebla de Zaragoza, Pue., Mexico",
+            "coords": [
+              19.042373599999998,
+              -98.1711618
+            ],
+            "gid": "ChIJUcWlr7jBz4URKhBYPEpceY8",
+            "kind": "finance",
+            "n": 1,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Western Union",
+            "address": "Av 14 Ote 3626, América Nte., 72340 Heroica Puebla de Zaragoza, Pue., Mexico",
+            "coords": [
+              19.0437607,
+              -98.1683084
+            ],
+            "gid": "ChIJt4E0aY7Bz4URt8Qa_ak7I20",
+            "kind": "finance",
+            "n": 1,
+            "status": "OPERATIONAL"
+          }
+        ],
+        "photoCount": 1,
+        "inputCount": 1
+      }
+    ],
+    "decisions": [
+      {
+        "answer": "No",
+        "score": 0.9815871668338628
+      },
+      {
+        "answer": "No",
+        "score": 0.9378993739856527
+      }
+    ],
+    "sharedInputs": [],
+    "sharedInputCount": 0
+  },
+  {
+    "id": "139",
+    "final_answer": "Yes",
+    "audited_status": "2",
+    "mode": "multimodal",
+    "distance": 5.113950333423576,
+    "pair": "original_pair",
+    "sharedCount": 0,
+    "sides": [
+      {
+        "name": "Malynovsʹkyy Rayonnyy Viddil Holovnoho Upravlinnya Dms Ukrayiny V Odesʹkiy Oblasti",
+        "address": "Akademika Filatova St, 23В, Odesa, Odes'ka oblast, Ukraine, 65000",
+        "coords": [
+          46.4350713,
+          30.717873
+        ],
+        "type": "Office and Industrial / Government / Government Offices",
+        "sources": [
+          "google_api"
+        ],
+        "gid": "ChIJZ3TymaUzxkAR2BaDyzvZhZw",
+        "photos": [
+          "075",
+          "076"
+        ],
+        "inputs": [
+          "075",
+          "076"
+        ],
+        "selected": {
+          "name": "Malynovsʹkyy Rayonnyy Viddil Holovnoho Upravlinnya Dms Ukrayiny V Odesʹkiy Oblasti",
+          "address": "Akademika Filatova St, 23В, Odesa, Odes'ka oblast, Ukraine, 65000",
+          "coords": [
+            46.4350713,
+            30.717872999999997
+          ],
+          "gid": "ChIJZ3TymaUzxkAR2BaDyzvZhZw",
+          "kind": "government_office",
+          "n": 2,
+          "status": "CLOSED_PERMANENTLY",
+          "source": "googles",
+          "match": "matched_google_source_id",
+          "photos": [
+            "075",
+            "076"
+          ]
+        },
+        "candidates": [
+          {
+            "name": "Малиновский отдел г. Одессы Государственной миграционной службы Украины",
+            "address": "Akademika Filatova St, 23-В, Odesa, Odes'ka oblast, Ukraine, 65000",
+            "coords": [
+              46.435046400000004,
+              30.7179425
+            ],
+            "gid": "ChIJSZHGmaUzxkARjZvE4q67rDU",
+            "kind": "government_office",
+            "n": 2,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Malynovsʹkyy police department in Odesa",
+            "address": "Akademika Filatova St, 23В, Odesa, Odes'ka oblast, Ukraine, 65000",
+            "coords": [
+              46.4353668,
+              30.718141999999997
+            ],
+            "gid": "ChIJAzEdnKUzxkAR7auBTuSlfDc",
+            "kind": "government_office",
+            "n": 1,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Kyyivsʹkyy district department in Odesa of the State Migration Service of Ukraine",
+            "address": "15A, Akademika Filatova St, 15А, Odesa, Odes'ka oblast, Ukraine, 65000",
+            "coords": [
+              46.433467199999996,
+              30.7214266
+            ],
+            "gid": "ChIJ9w2Da6QzxkARNBCC3I_4ne4",
+            "kind": "government_office",
+            "n": 1,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Malynovsʹkyy Rayonnyy Viddil Holovnoho Upravlinnya Dms Ukrayiny V Odesʹkiy Oblasti",
+            "address": "Akademika Filatova St, 23В, Odesa, Odes'ka oblast, Ukraine, 65000",
+            "coords": [
+              46.4350713,
+              30.717872999999997
+            ],
+            "gid": "ChIJZ3TymaUzxkAR2BaDyzvZhZw",
+            "kind": "government_office",
+            "n": 2,
+            "status": "CLOSED_PERMANENTLY"
+          }
+        ],
+        "photoCount": 2,
+        "inputCount": 2
+      },
+      {
+        "name": "Малиновский Відділ Поліції",
+        "address": "23в Академіка Філатова вулиця, Яськівська сільська громада, Ukraine",
+        "coords": [
+          46.435078,
+          30.717939
+        ],
+        "type": "Office and Industrial / Government / Police Station",
+        "sources": [
+          "osm",
+          "tomtom"
+        ],
+        "gid": "",
+        "photos": [],
+        "inputs": [],
+        "selected": null,
+        "candidates": [
+          {
+            "name": "Malynovsʹkyy police department in Odesa",
+            "address": "Akademika Filatova St, 23В, Odesa, Odes'ka oblast, Ukraine, 65000",
+            "coords": [
+              46.4353668,
+              30.718141999999997
+            ],
+            "gid": "ChIJAzEdnKUzxkAR7auBTuSlfDc",
+            "kind": "government_office",
+            "n": 1,
+            "status": "OPERATIONAL"
+          }
+        ],
+        "photoCount": 0,
+        "inputCount": 0
+      }
+    ],
+    "decisions": [
+      {
+        "answer": "Yes",
+        "score": 0.5718144096547686
+      },
+      {
+        "answer": "Yes",
+        "score": 0.6561830738997068
+      }
+    ],
+    "sharedInputs": [],
+    "sharedInputCount": 0
+  },
+  {
+    "id": "148",
+    "final_answer": "Yes",
+    "audited_status": "2",
+    "mode": "static",
+    "distance": 432.2372960500414,
+    "pair": "google_truth_pair",
+    "sharedCount": 0,
+    "sides": [
+      {
+        "name": "La Crepa",
+        "address": "Sericultura 173, 20 de Noviembre, Venustiano Carranza, 15300 Ciudad de México, CDMX, Mexico",
+        "coords": [
+          19.4449716,
+          -99.1103361
+        ],
+        "type": "Food and Drink / Dessert Shop / Dessert Shop",
+        "sources": [
+          "google_api"
+        ],
+        "gid": "ChIJw_6kRVr50YURVrkuEaDzrPU",
+        "photos": [
+          "077",
+          "078",
+          "079",
+          "080"
+        ],
+        "inputs": [],
+        "selected": {
+          "name": "La Crepa",
+          "address": "Sericultura 173, 20 de Noviembre, Venustiano Carranza, 15300 Ciudad de México, CDMX, Mexico",
+          "coords": [
+            19.4449716,
+            -99.1103361
+          ],
+          "gid": "ChIJw_6kRVr50YURVrkuEaDzrPU",
+          "kind": "dessert_shop",
+          "n": 4,
+          "status": "CLOSED_PERMANENTLY",
+          "source": "googles",
+          "match": "matched_google_source_id",
+          "photos": [
+            "079",
+            "077",
+            "078",
+            "081"
+          ]
+        },
+        "candidates": [
+          {
+            "name": "El Rincón de la Crepa y Más",
+            "address": "C. Ote. 158 87, Moctezuma 2da Secc, Venustiano Carranza, 15530 Ciudad de México, CDMX, Mexico",
+            "coords": [
+              19.4278141,
+              -99.1010396
+            ],
+            "gid": "ChIJ-cYWMaj-0YURXpiX3-ChhYM",
+            "kind": "dessert_shop",
+            "n": 6,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "La Crepé Oficial",
+            "address": "Sahuaripa 2, Álvaro Obregón, Venustiano Carranza, 15990 Ciudad de México, CDMX, Mexico",
+            "coords": [
+              19.413630299999998,
+              -99.1191396
+            ],
+            "gid": "ChIJT2CFQXj_0YUR3ZQyOxeEwLk",
+            "kind": "dessert_shop",
+            "n": 4,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "La Crepe Parisienne Oceanía",
+            "address": "Av. del Peñón 355, Moctezuma 2da Secc, Venustiano Carranza, 15530 Ciudad de México, CDMX, Mexico",
+            "coords": [
+              19.4392492,
+              -99.09429689999999
+            ],
+            "gid": "ChIJZ3UuGA370YUR8VluKITZ0Lc",
+            "kind": "dessert_shop",
+            "n": 6,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "La Crepa",
+            "address": "Sericultura 173, 20 de Noviembre, Venustiano Carranza, 15300 Ciudad de México, CDMX, Mexico",
+            "coords": [
+              19.4449716,
+              -99.1103361
+            ],
+            "gid": "ChIJw_6kRVr50YURVrkuEaDzrPU",
+            "kind": "dessert_shop",
+            "n": 4,
+            "status": "CLOSED_PERMANENTLY"
+          }
+        ],
+        "photoCount": 4,
+        "inputCount": 0
+      },
+      {
+        "name": "La Crepa",
+        "address": "Calle Sericultura, Quinto Tramo 20 de Noviembre, Mexico",
+        "coords": [
+          19.448707,
+          -99.1092
+        ],
+        "type": "Food and Drink / Drinks / Coffee Shop",
+        "sources": [
+          "tomtom",
+          "algo_update"
+        ],
+        "gid": "",
+        "photos": [],
+        "inputs": [],
+        "selected": {
+          "name": "La Crepa",
+          "address": "Sericultura 173, 20 de Noviembre, Venustiano Carranza, 15300 Ciudad de México, CDMX, Mexico",
+          "coords": [
+            19.4449716,
+            -99.1103361
+          ],
+          "gid": "ChIJw_6kRVr50YURVrkuEaDzrPU",
+          "kind": "dessert_shop",
+          "n": 4,
+          "status": "CLOSED_PERMANENTLY",
+          "source": "googles",
+          "match": "matched_google_exact_name",
+          "photos": [
+            "079",
+            "077",
+            "078",
+            "081"
+          ]
+        },
+        "candidates": [
+          {
+            "name": "La Crêpe Parisienne Tepeyac",
+            "address": "Av. Ing. Eduardo Molina 6730, Granjas Modernas, Gustavo A. Madero, 07460 Ciudad de México, CDMX, Mexico",
+            "coords": [
+              19.4779083,
+              -99.099081
+            ],
+            "gid": "ChIJa3hHsPv70YURXqNgrnX6sQY",
+            "kind": "dessert_shop",
+            "n": 5,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "La Crepe Parisienne Oceanía",
+            "address": "Av. del Peñón 355, Moctezuma 2da Secc, Venustiano Carranza, 15530 Ciudad de México, CDMX, Mexico",
+            "coords": [
+              19.4392492,
+              -99.09429689999999
+            ],
+            "gid": "ChIJZ3UuGA370YUR8VluKITZ0Lc",
+            "kind": "dessert_shop",
+            "n": 6,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "La Crepé Oficial",
+            "address": "Sahuaripa 2, Álvaro Obregón, Venustiano Carranza, 15990 Ciudad de México, CDMX, Mexico",
+            "coords": [
+              19.413630299999998,
+              -99.1191396
+            ],
+            "gid": "ChIJT2CFQXj_0YUR3ZQyOxeEwLk",
+            "kind": "dessert_shop",
+            "n": 4,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Las Crepas",
+            "address": "Calz. Ignacio Zaragoza 200, 7 de Julio, Venustiano Carranza, 15390 Ciudad de México, CDMX, Mexico",
+            "coords": [
+              19.4295196,
+              -99.1121245
+            ],
+            "gid": "ChIJDfDY9q3-0YURgBKXBcmIo3c",
+            "kind": "dessert_shop",
+            "n": 2,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "El Rincón de la Crepa y Más",
+            "address": "C. Ote. 158 87, Moctezuma 2da Secc, Venustiano Carranza, 15530 Ciudad de México, CDMX, Mexico",
+            "coords": [
+              19.4278141,
+              -99.1010396
+            ],
+            "gid": "ChIJ-cYWMaj-0YURXpiX3-ChhYM",
+            "kind": "dessert_shop",
+            "n": 6,
+            "status": "OPERATIONAL"
+          }
+        ],
+        "photoCount": 0,
+        "inputCount": 0
+      }
+    ],
+    "decisions": [
+      {
+        "answer": "Yes",
+        "score": null
+      },
+      {
+        "answer": "Yes",
+        "score": null
+      }
+    ],
+    "sharedInputs": [],
+    "sharedInputCount": 0
+  },
+  {
+    "id": "150",
+    "final_answer": "No",
+    "audited_status": "1",
+    "mode": "multimodal",
+    "distance": 16.711394327879738,
+    "pair": "google_truth_pair",
+    "sharedCount": 0,
+    "sides": [
+      {
+        "name": "Soon Seng Vegetarian",
+        "address": "1 Kadayanallur St, #01-15 Maxwell Food Centre, Singapore 069184",
+        "coords": [
+          1.2803157,
+          103.8449045
+        ],
+        "type": "Food and Drink / Restaurant / Restaurants",
+        "sources": [
+          "google_api"
+        ],
+        "gid": "ChIJ23VgTQ0Z2jERNuCCmFxot0k",
+        "photos": [
+          "082",
+          "083"
+        ],
+        "inputs": [
+          "082",
+          "083"
+        ],
+        "selected": {
+          "name": "Soon Seng Vegetarian",
+          "address": "1 Kadayanallur St, #01-15 Maxwell Food Centre, Singapore 069184",
+          "coords": [
+            1.2803156999999998,
+            103.8449045
+          ],
+          "gid": "ChIJ23VgTQ0Z2jERNuCCmFxot0k",
+          "kind": "restaurant",
+          "n": 2,
+          "status": "CLOSED_PERMANENTLY",
+          "source": "googles",
+          "match": "matched_google_source_id",
+          "photos": [
+            "082",
+            "083"
+          ]
+        },
+        "candidates": [
+          {
+            "name": "Soon Seng Vegetarian",
+            "address": "1 Kadayanallur St, #01-15 Maxwell Food Centre, Singapore 069184",
+            "coords": [
+              1.2803156999999998,
+              103.8449045
+            ],
+            "gid": "ChIJ23VgTQ0Z2jERNuCCmFxot0k",
+            "kind": "restaurant",
+            "n": 2,
+            "status": "CLOSED_PERMANENTLY"
+          },
+          {
+            "name": "Soon Lee Vegetarian",
+            "address": "7 Maxwell Rd, #01-09, Singapore 069111",
+            "coords": [
+              1.2794012,
+              103.8467008
+            ],
+            "gid": "ChIJd3FBZQAZ2jERvq8ATZjJQO8",
+            "kind": "restaurant",
+            "n": 6,
+            "status": "OPERATIONAL"
+          }
+        ],
+        "photoCount": 2,
+        "inputCount": 2
+      },
+      {
+        "name": "Shun Cheng Vegetarian Food",
+        "address": "1 Kadayanallur St",
+        "coords": [
+          1.28018,
+          103.84484
+        ],
+        "type": "Food and Drink / Restaurant / Restaurants",
+        "sources": [
+          "fsq"
+        ],
+        "gid": "",
+        "photos": [],
+        "inputs": [
+          "084",
+          "085",
+          "086",
+          "087"
+        ],
+        "selected": {
+          "name": "Shun Cheng Vegetarian Food",
+          "address": "1 Kadayanallur St, Singapore 069184",
+          "coords": [
+            1.280551,
+            103.844456
+          ],
+          "gid": "ChIJ3x7is3IZ2jER0SrrmnRomBg",
+          "kind": "restaurant",
+          "n": 4,
+          "status": "CLOSED_PERMANENTLY",
+          "source": "corr_googles",
+          "match": "matched_google_exact_name",
+          "photos": [
+            "084",
+            "085",
+            "086",
+            "087"
+          ]
+        },
+        "candidates": [
+          {
+            "name": "Shun Cheng Vegetarian Food",
+            "address": "1 Kadayanallur St, Singapore 069184",
+            "coords": [
+              1.280551,
+              103.844456
+            ],
+            "gid": "ChIJ3x7is3IZ2jER0SrrmnRomBg",
+            "kind": "restaurant",
+            "n": 4,
+            "status": "CLOSED_PERMANENTLY"
+          }
+        ],
+        "photoCount": 0,
+        "inputCount": 4
+      }
+    ],
+    "decisions": [
+      {
+        "answer": "No",
+        "score": 0.8069178925475414
+      },
+      {
+        "answer": "No",
+        "score": 0.7383770608695686
+      }
+    ],
+    "sharedInputs": [],
+    "sharedInputCount": 0
+  },
+  {
+    "id": "158",
+    "final_answer": "No",
+    "audited_status": "1",
+    "mode": "multimodal",
+    "distance": 10.639421929658061,
+    "pair": "original_pair",
+    "sharedCount": 0,
+    "sides": [
+      {
+        "name": "đại lý bánh keo Sinh Đào",
+        "address": "Q8QW+XQ5, Chăm Mát, Hòa Bình, Việt Nam",
+        "coords": [
+          20.7898871,
+          105.3469835
+        ],
+        "type": "Other / Other / Other",
+        "sources": [
+          "google_api"
+        ],
+        "gid": "ChIJBblX3DprNDERgUSRXwY6xSA",
+        "photos": [],
+        "inputs": [],
+        "selected": null,
+        "candidates": [
+          {
+            "name": "Hunnie Cake Lambanhngon",
+            "address": "65 Ng. 111 P. Cù Chính Lan, Phương Liệt, Hà Nội 100000, Vietnam",
+            "coords": [
+              20.9983835,
+              105.82494469999999
+            ],
+            "gid": "ChIJOUFFIIasNTERPzaWlHe5zEM",
+            "kind": "pastry_shop",
+            "n": 4,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Thu Hường Cake",
+            "address": "11 P. Dịch Vọng, Cầu Giấy, Hà Nội, Vietnam",
+            "coords": [
+              21.0336548,
+              105.7939557
+            ],
+            "gid": "ChIJfWIj2UerNTERRZZmsiHc9ZY",
+            "kind": "bakery",
+            "n": 8,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Hai Ha Bakery",
+            "address": "25 Trương Định, Tương Mai, Hà Nội, Vietnam",
+            "coords": [
+              20.9951752,
+              105.8498803
+            ],
+            "gid": "ChIJEe0YFW2sNTER7BhlLUR2QX8",
+            "kind": "candy_store",
+            "n": 8,
+            "status": "OPERATIONAL"
+          }
+        ],
+        "photoCount": 0,
+        "inputCount": 0
+      },
+      {
+        "name": "Cửa Hàng Tap Hoá Sinh Đào",
+        "address": "100 13 Lý Thái Tổng, Chăm Mát, Thống Nhất, Phú Thọ, Vietnam",
+        "coords": [
+          20.789805,
+          105.347036
+        ],
+        "type": "",
+        "sources": [
+          "google_api"
+        ],
+        "gid": "",
+        "photos": [
+          "088",
+          "089",
+          "090"
+        ],
+        "inputs": [
+          "088",
+          "089",
+          "090"
+        ],
+        "selected": {
+          "name": "Cửa Hàng Tap Hoá Sinh Đào",
+          "address": "100 13 Lý Thái Tổng, Chăm Mát, Thống Nhất, Phú Thọ, Vietnam",
+          "coords": [
+            20.7898054,
+            105.347036
+          ],
+          "gid": "ChIJVZ_63DprNDERy6Ubn08qhyY",
+          "kind": "grocery_store",
+          "n": 5,
+          "status": "OPERATIONAL",
+          "source": "corr_googles",
+          "match": "matched_google_source_id",
+          "photos": [
+            "093",
+            "094",
+            "089"
+          ]
+        },
+        "candidates": [
+          {
+            "name": "Cửa Hàng Tap Hoá Sinh Đào",
+            "address": "100 13 Lý Thái Tổng, Chăm Mát, Thống Nhất, Phú Thọ, Vietnam",
+            "coords": [
+              20.7898054,
+              105.347036
+            ],
+            "gid": "ChIJVZ_63DprNDERy6Ubn08qhyY",
+            "kind": "grocery_store",
+            "n": 5,
+            "status": "OPERATIONAL"
+          }
+        ],
+        "photoCount": 5,
+        "inputCount": 5
+      }
+    ],
+    "decisions": [
+      {
+        "answer": "No",
+        "score": 0.9389278245360804
+      },
+      {
+        "answer": "No",
+        "score": 0.6406305069107929
+      }
+    ],
+    "sharedInputs": [],
+    "sharedInputCount": 0
+  },
+  {
+    "id": "173",
+    "final_answer": "Yes",
+    "audited_status": "2",
+    "mode": "multimodal",
+    "distance": 19.87423655627154,
+    "pair": "original_pair",
+    "sharedCount": 0,
+    "sides": [
+      {
+        "name": "Apc Roofing",
+        "address": "W Colonial Dr, Winter Garden, FL 34787, USA",
+        "coords": [
+          28.5507364,
+          -81.5757941
+        ],
+        "type": "Office and Industrial / Other Office and Industrial / Office And Industrial",
+        "sources": [
+          "google_api"
+        ],
+        "gid": "ChIJk9QiUqeD54gRpm0cqLUAYC4",
+        "photos": [
+          "095"
+        ],
+        "inputs": [
+          "095"
+        ],
+        "selected": {
+          "name": "Apc Roofing",
+          "address": "W Colonial Dr, Winter Garden, FL 34787, USA",
+          "coords": [
+            28.550736399999998,
+            -81.5757941
+          ],
+          "gid": "ChIJk9QiUqeD54gRpm0cqLUAYC4",
+          "kind": "roofing_contractor",
+          "n": 1,
+          "status": "CLOSED_PERMANENTLY",
+          "source": "googles",
+          "match": "matched_google_source_id",
+          "photos": [
+            "095"
+          ]
+        },
+        "candidates": [
+          {
+            "name": "APC Roofing",
+            "address": "150 W Hwy 50, Clermont, FL 34711, USA",
+            "coords": [
+              28.5516097,
+              -81.7570389
+            ],
+            "gid": "ChIJja0eXlqP54gRHo7bYgM0oNk",
+            "kind": "roofing_contractor",
+            "n": 8,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Apc Roofing",
+            "address": "W Colonial Dr, Winter Garden, FL 34787, USA",
+            "coords": [
+              28.550736399999998,
+              -81.5757941
+            ],
+            "gid": "ChIJk9QiUqeD54gRpm0cqLUAYC4",
+            "kind": "roofing_contractor",
+            "n": 1,
+            "status": "CLOSED_PERMANENTLY"
+          }
+        ],
+        "photoCount": 1,
+        "inputCount": 1
+      },
+      {
+        "name": "APC Roofing, LLC.",
+        "address": "13024 W Colonial Dr, Winter Garden, FL, United States",
+        "coords": [
+          28.55057,
+          -81.57572
+        ],
+        "type": "Lifestyle services / Home Improvement Service / Home Improvement Service",
+        "sources": [
+          "overture"
+        ],
+        "gid": "",
+        "photos": [],
+        "inputs": [],
+        "selected": null,
+        "candidates": [
+          {
+            "name": "APC Roofing",
+            "address": "150 W Hwy 50, Clermont, FL 34711, USA",
+            "coords": [
+              28.5516097,
+              -81.7570389
+            ],
+            "gid": "ChIJja0eXlqP54gRHo7bYgM0oNk",
+            "kind": "roofing_contractor",
+            "n": 8,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Apc Roofing",
+            "address": "W Colonial Dr, Winter Garden, FL 34787, USA",
+            "coords": [
+              28.550736399999998,
+              -81.5757941
+            ],
+            "gid": "ChIJk9QiUqeD54gRpm0cqLUAYC4",
+            "kind": "roofing_contractor",
+            "n": 1,
+            "status": "CLOSED_PERMANENTLY"
+          }
+        ],
+        "photoCount": 0,
+        "inputCount": 0
+      }
+    ],
+    "decisions": [
+      {
+        "answer": "Yes",
+        "score": 0.794288419021263
+      },
+      {
+        "answer": "Yes",
+        "score": 0.8894812793802919
+      }
+    ],
+    "sharedInputs": [],
+    "sharedInputCount": 0
+  },
+  {
+    "id": "175",
+    "final_answer": "No",
+    "audited_status": "1",
+    "mode": "multimodal",
+    "distance": 163.59163852003383,
+    "pair": "original_pair",
+    "sharedCount": 0,
+    "sides": [
+      {
+        "name": "UPS Access Point",
+        "address": "Travessera de Gràcia, 129, Gràcia, 08012 Barcelona, España",
+        "coords": [
+          41.40026,
+          2.15607
+        ],
+        "type": "Lifestyle services / Logistic Service / Courier Service",
+        "sources": [
+          "google_api"
+        ],
+        "gid": "ChIJ-Vov50mjpBIRM3CGzoPxpck",
+        "photos": [],
+        "inputs": [],
+        "selected": {
+          "name": "UPS Access Point",
+          "address": "Travessera de Gràcia, 129, Gràcia, 08012 Barcelona, Spain",
+          "coords": [
+            41.400259999999996,
+            2.1560699999999997
+          ],
+          "gid": "ChIJ-Vov50mjpBIRM3CGzoPxpck",
+          "kind": "shipping_service",
+          "n": 2,
+          "status": "CLOSED_PERMANENTLY",
+          "source": "googles",
+          "match": "matched_google_source_id",
+          "photos": []
+        },
+        "candidates": [
+          {
+            "name": "UPS Access Point",
+            "address": "Carrer de Marià Cubí, 57, Sarrià-Sant Gervasi, 08006 Barcelona, Spain",
+            "coords": [
+              41.3980628,
+              2.149529
+            ],
+            "gid": "ChIJJ9SjGIijpBIR8eiUdaICIxk",
+            "kind": "shipping_service",
+            "n": 2,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "UPS Access Point",
+            "address": "Travessera de Gràcia, 194, Gràcia, 08012 Barcelona, Spain",
+            "coords": [
+              41.402727999999996,
+              2.1601879999999998
+            ],
+            "gid": "ChIJDW6VXGmjpBIRc97GMYVs85I",
+            "kind": "shipping_service",
+            "n": 1,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "UPS Access Point",
+            "address": "Pg. de St. Joan, 168, L2, Gràcia, 08037 Barcelona, Spain",
+            "coords": [
+              41.40298000000001,
+              2.16552
+            ],
+            "gid": "ChIJq17GHeyjpBIRwUcx1YB80ZA",
+            "kind": "shipping_service",
+            "n": 1,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "UPS Access Point",
+            "address": "Plaça del Sol, 22, Gràcia, 08012 Barcelona, Spain",
+            "coords": [
+              41.4014673,
+              2.1564742
+            ],
+            "gid": "ChIJubFjPBmjpBIRb3kSZlodDL8",
+            "kind": "shipping_service",
+            "n": 2,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "UPS Access Point",
+            "address": "Trav. de Dalt, 50, Gràcia, 08024 Barcelona, Spain",
+            "coords": [
+              41.4092468,
+              2.1547801
+            ],
+            "gid": "ChIJPWw-VgOjpBIRLNZtRw7PfGQ",
+            "kind": "shipping_service",
+            "n": 2,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "UPS Access Point",
+            "address": "C DEL ESCORIAL, Plaça d'En Joanic, 1, Gràcia, 08024 Barcelona, Spain",
+            "coords": [
+              41.4057114,
+              2.1625863000000005
+            ],
+            "gid": "ChIJnSh03LijpBIRLXTHXJxVP7Y",
+            "kind": "shipping_service",
+            "n": 2,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "UPS Access Point",
+            "address": "Travessera de Gràcia, 129, Gràcia, 08012 Barcelona, Spain",
+            "coords": [
+              41.400259999999996,
+              2.1560699999999997
+            ],
+            "gid": "ChIJ-Vov50mjpBIRM3CGzoPxpck",
+            "kind": "shipping_service",
+            "n": 2,
+            "status": "CLOSED_PERMANENTLY"
+          }
+        ],
+        "photoCount": 2,
+        "inputCount": 2
+      },
+      {
+        "name": "UPS Access Point",
+        "address": "Sant Pere Martir 24, 08012 Barcelona, España",
+        "coords": [
+          41.39927,
+          2.15752
+        ],
+        "type": "Office and Industrial / Business Facility / Business Facilities",
+        "sources": [
+          "overture"
+        ],
+        "gid": "",
+        "photos": [],
+        "inputs": [],
+        "selected": null,
+        "candidates": [
+          {
+            "name": "UPS Access Point",
+            "address": "Travessera de Gràcia, 194, Gràcia, 08012 Barcelona, Spain",
+            "coords": [
+              41.402727999999996,
+              2.1601879999999998
+            ],
+            "gid": "ChIJDW6VXGmjpBIRc97GMYVs85I",
+            "kind": "shipping_service",
+            "n": 1,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "UPS Access Point",
+            "address": "Carrer de Marià Cubí, 57, Sarrià-Sant Gervasi, 08006 Barcelona, Spain",
+            "coords": [
+              41.3980628,
+              2.149529
+            ],
+            "gid": "ChIJJ9SjGIijpBIR8eiUdaICIxk",
+            "kind": "shipping_service",
+            "n": 2,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "UPS Access Point",
+            "address": "Pg. de St. Joan, 168, L2, Gràcia, 08037 Barcelona, Spain",
+            "coords": [
+              41.40298000000001,
+              2.16552
+            ],
+            "gid": "ChIJq17GHeyjpBIRwUcx1YB80ZA",
+            "kind": "shipping_service",
+            "n": 1,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "UPS Access Point",
+            "address": "Carrer de Bailèn, 210, Gràcia, 08037 Barcelona, Spain",
+            "coords": [
+              41.402181500000005,
+              2.1640004999999998
+            ],
+            "gid": "ChIJTwCw1TOjpBIREST0-Eb8TL8",
+            "kind": "shipping_service",
+            "n": 2,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "UPS Access Point",
+            "address": "Plaça del Sol, 22, Gràcia, 08012 Barcelona, Spain",
+            "coords": [
+              41.4014673,
+              2.1564742
+            ],
+            "gid": "ChIJubFjPBmjpBIRb3kSZlodDL8",
+            "kind": "shipping_service",
+            "n": 2,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "UPS Access Point",
+            "address": "C DEL ESCORIAL, Plaça d'En Joanic, 1, Gràcia, 08024 Barcelona, Spain",
+            "coords": [
+              41.4057114,
+              2.1625863000000005
+            ],
+            "gid": "ChIJnSh03LijpBIRLXTHXJxVP7Y",
+            "kind": "shipping_service",
+            "n": 2,
+            "status": "OPERATIONAL"
+          }
+        ],
+        "photoCount": 0,
+        "inputCount": 0
+      }
+    ],
+    "decisions": [
+      {
+        "answer": "No",
+        "score": 0.9610973219969445
+      },
+      {
+        "answer": "No",
+        "score": 0.7611512256927508
+      }
+    ],
+    "sharedInputs": [],
+    "sharedInputCount": 0
+  },
+  {
+    "id": "178",
+    "final_answer": "Yes",
+    "audited_status": "2",
+    "mode": "multimodal",
+    "distance": 52.62212272524817,
+    "pair": "original_pair",
+    "sharedCount": 0,
+    "sides": [
+      {
+        "name": "Apartamento en la playa",
+        "address": "Carrer de Mercè Rodoreda, 1, 17300 Blanes, Girona, España",
+        "coords": [
+          41.6597716,
+          2.7813655
+        ],
+        "type": "",
+        "sources": [
+          "google_api"
+        ],
+        "gid": "ChIJj6AxTQAXuxIR2DmNVDrg2Ao",
+        "photos": [
+          "098",
+          "099",
+          "100"
+        ],
+        "inputs": [
+          "098",
+          "099",
+          "100"
+        ],
+        "selected": {
+          "name": "Apartamento en la playa",
+          "address": "Carrer de Mercè Rodoreda, 1, 17300 Blanes, Girona, Spain",
+          "coords": [
+            41.6597716,
+            2.7813654999999997
+          ],
+          "gid": "ChIJj6AxTQAXuxIR2DmNVDrg2Ao",
+          "kind": "lodging",
+          "n": 3,
+          "status": "OPERATIONAL",
+          "source": "googles",
+          "match": "matched_google_source_id",
+          "photos": [
+            "099",
+            "098",
+            "100"
+          ]
+        },
+        "candidates": [
+          {
+            "name": "Apartamento en la Playa",
+            "address": "17300 Blanes, Girona, Spain",
+            "coords": [
+              41.6645889,
+              2.7836499000000003
+            ],
+            "gid": "ChIJTTiclxwWuxIRCH_tUtzD6yw",
+            "kind": "lodging",
+            "n": 0,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Apartamento cerca de la playa - Apartment",
+            "address": "17300 Blanes, Girona, Spain",
+            "coords": [
+              41.674179099999996,
+              2.79073
+            ],
+            "gid": "ChIJ22QyqTsWuxIRnt5LzQM8Cqc",
+            "kind": "lodging",
+            "n": 0,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Apartamento cerca de la playa - Apartment",
+            "address": "17300 Blanes, Girona, Spain",
+            "coords": [
+              41.674179099999996,
+              2.79073
+            ],
+            "gid": "ChIJ22QyqTsWuxIRfUTxFtMxzVQ",
+            "kind": "lodging",
+            "n": 0,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Apartamento en la playa",
+            "address": "Carrer de Mercè Rodoreda, 1, 17300 Blanes, Girona, Spain",
+            "coords": [
+              41.6597716,
+              2.7813654999999997
+            ],
+            "gid": "ChIJj6AxTQAXuxIR2DmNVDrg2Ao",
+            "kind": "lodging",
+            "n": 3,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Apartamento frente a la playa Blanes Costa Brava",
+            "address": "17300 Blanes, Girona, Spain",
+            "coords": [
+              41.6606216,
+              2.7827401000000003
+            ],
+            "gid": "ChIJwfEedxwWuxIRIONATVRwPas",
+            "kind": "lodging",
+            "n": 0,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Pierre & Vacances Blanes Playa",
+            "address": "Passeig de s'Abanell, 32, 17300 Blanes, Girona, Spain",
+            "coords": [
+              41.664273,
+              2.784198
+            ],
+            "gid": "ChIJ__-PIhkWuxIRb4bWqzaDNfg",
+            "kind": "lodging",
+            "n": 8,
+            "status": "OPERATIONAL"
+          }
+        ],
+        "photoCount": 3,
+        "inputCount": 3
+      },
+      {
+        "name": "Apartment Blanes Playa by Interhome",
+        "address": "Costa Brava y, 17300 Girona, Spain",
+        "coords": [
+          41.659626,
+          2.781968
+        ],
+        "type": "Accommodation / Entire House / Homestay",
+        "sources": [
+          "agoda"
+        ],
+        "gid": "",
+        "photos": [
+          "101",
+          "102",
+          "103",
+          "104",
+          "105",
+          "106",
+          "107"
+        ],
+        "inputs": [
+          "101",
+          "102",
+          "103",
+          "104",
+          "105",
+          "106",
+          "107"
+        ],
+        "selected": null,
+        "candidates": [
+          {
+            "name": "Pierre & Vacances Blanes Playa",
+            "address": "Passeig de s'Abanell, 32, 17300 Blanes, Girona, Spain",
+            "coords": [
+              41.664273,
+              2.784198
+            ],
+            "gid": "ChIJ__-PIhkWuxIRb4bWqzaDNfg",
+            "kind": "lodging",
+            "n": 7,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Apartamento Consul Park",
+            "address": "Carrer de Pompeu Fabra, 1, 17300 Blanes, Girona, Spain",
+            "coords": [
+              41.6630028,
+              2.7811756
+            ],
+            "gid": "ChIJoaHLLgAXuxIR8xKQUhn7KKg",
+            "kind": "lodging",
+            "n": 7,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Apartamentos Playa Cala'n Blanes",
+            "address": "Ronda de sa Punta, 59, 07769 Ciutadella, Illes Balears, Spain",
+            "coords": [
+              40.000238599999996,
+              3.8116537
+            ],
+            "gid": "ChIJo6_qz0wBvhIRFxFQX8Y4U3k",
+            "kind": "apartment_complex",
+            "n": 7,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Bravaholidays - Lloguer d'apartaments",
+            "address": "Passeig de s'Abanell, 33, 17300 Blanes, Girona, Spain",
+            "coords": [
+              41.663988499999995,
+              2.7840108
+            ],
+            "gid": "ChIJdyFoajgXuxIRF0KH2fb4u9I",
+            "kind": "real_estate_agency",
+            "n": 7,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Costa Brava Natura - Villas & Apartments",
+            "address": "Camí de Santa Cristina, 17300 Blanes, Girona, Spain",
+            "coords": [
+              41.6849519,
+              2.806234
+            ],
+            "gid": "ChIJafg3AYgXuxIR3ZEcXG9al3w",
+            "kind": "travel_agency",
+            "n": 6,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Apartamentos Blanes-Condal",
+            "address": "Carrer d'Ignasi Iglesias, 2, 17300 Blanes, Girona, Spain",
+            "coords": [
+              41.661235399999995,
+              2.7819879
+            ],
+            "gid": "ChIJT9LxaxwWuxIRDlrJyaDpers",
+            "kind": "hotel",
+            "n": 6,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Family Apartment Blanes",
+            "address": "Carrer García Lorca, 17300 Blanes, Girona, Spain",
+            "coords": [
+              41.6678545,
+              2.7763887
+            ],
+            "gid": "ChIJS_bHo_Q9uxIRP_eHB6Mq3-c",
+            "kind": "lodging",
+            "n": 6,
+            "status": "OPERATIONAL"
+          }
+        ],
+        "photoCount": 7,
+        "inputCount": 7
+      }
+    ],
+    "decisions": [
+      {
+        "answer": "Yes",
+        "score": 0.500651934385591
+      },
+      {
+        "answer": "Yes",
+        "score": 0.6546968876050705
+      }
+    ],
+    "sharedInputs": [],
+    "sharedInputCount": 0
+  },
+  {
+    "id": "183",
+    "final_answer": "No",
+    "audited_status": "1",
+    "mode": "multimodal",
+    "distance": 44.52067325278495,
+    "pair": "google_truth_pair",
+    "sharedCount": 0,
+    "sides": [
+      {
+        "name": "Sude Tuhafiye",
+        "address": "Dumlupınar, Atatürk Cd., 02300 Besni/Adıyaman, Türkiye",
+        "coords": [
+          37.6901718,
+          37.863296
+        ],
+        "type": "Shopping / Apparel and Accessories / Clothing Store",
+        "sources": [
+          "google_api"
+        ],
+        "gid": "ChIJeW7yajhWMhUR12yHi4l8Cak",
+        "photos": [
+          "108"
+        ],
+        "inputs": [
+          "108"
+        ],
+        "selected": {
+          "name": "Sude Tuhafiye",
+          "address": "Dumlupınar, Atatürk Cd., 02300 Besni/Adıyaman, Türkiye",
+          "coords": [
+            37.6901718,
+            37.863296
+          ],
+          "gid": "ChIJeW7yajhWMhUR12yHi4l8Cak",
+          "kind": "clothing_store",
+          "n": 3,
+          "status": "CLOSED_PERMANENTLY",
+          "source": "googles",
+          "match": "matched_google_source_id",
+          "photos": [
+            "108"
+          ]
+        },
+        "candidates": [
+          {
+            "name": "Sude çiçekçilik ve tuhafiye",
+            "address": "Dumlupınar, Atatürk Cd., 02300 Besni/Adıyaman, Türkiye",
+            "coords": [
+              37.690563,
+              37.863188799999996
+            ],
+            "gid": "ChIJO-CvOgBXMhURU3gLVl4CnF0",
+            "kind": "florist",
+            "n": 1,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Sude shop tuhafiye çeyiz",
+            "address": "Kanarya Şahin Caddesi &, Kanarya, Üveyik Sk. No:3 D:1a, 34290 Küçükçekmece/İstanbul, Türkiye",
+            "coords": [
+              41.011133699999995,
+              28.776366099999997
+            ],
+            "gid": "ChIJf9UoQvijyhQRxi8y7lCisYQ",
+            "kind": "store",
+            "n": 8,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Sude Tuhafiye",
+            "address": "Güzelyalı, 81155. Sk. No:4, 01170 Çukurova/Adana, Türkiye",
+            "coords": [
+              37.0490073,
+              35.297197499999996
+            ],
+            "gid": "ChIJNWtLiveJKBUREv2tuW0d0sU",
+            "kind": "store",
+            "n": 1,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Sude Tuhafiye",
+            "address": "Dumlupınar, Atatürk Cd., 02300 Besni/Adıyaman, Türkiye",
+            "coords": [
+              37.6901718,
+              37.863296
+            ],
+            "gid": "ChIJeW7yajhWMhUR12yHi4l8Cak",
+            "kind": "clothing_store",
+            "n": 3,
+            "status": "CLOSED_PERMANENTLY"
+          }
+        ],
+        "photoCount": 3,
+        "inputCount": 3
+      },
+      {
+        "name": "Sude çiçekçilik ve tuhafiye",
+        "address": "Dumlupınar, Atatürk Cd., 02300 Besni/Adıyaman, تركيا",
+        "coords": [
+          37.690563,
+          37.863189
+        ],
+        "type": "Shopping / Retail and Lifestyle Stores / Flower Store",
+        "sources": [
+          "google_api"
+        ],
+        "gid": "",
+        "photos": [
+          "111"
+        ],
+        "inputs": [
+          "111"
+        ],
+        "selected": {
+          "name": "Sude çiçekçilik ve tuhafiye",
+          "address": "Dumlupınar, Atatürk Cd., 02300 Besni/Adıyaman, Türkiye",
+          "coords": [
+            37.690563,
+            37.863188799999996
+          ],
+          "gid": "ChIJO-CvOgBXMhURU3gLVl4CnF0",
+          "kind": "florist",
+          "n": 1,
+          "status": "OPERATIONAL",
+          "source": "corr_googles",
+          "match": "matched_google_source_id",
+          "photos": [
+            "111"
+          ]
+        },
+        "candidates": [
+          {
+            "name": "Sude çiçekçilik ve tuhafiye",
+            "address": "Dumlupınar, Atatürk Cd., 02300 Besni/Adıyaman, Türkiye",
+            "coords": [
+              37.690563,
+              37.863188799999996
+            ],
+            "gid": "ChIJO-CvOgBXMhURU3gLVl4CnF0",
+            "kind": "florist",
+            "n": 1,
+            "status": "OPERATIONAL"
+          }
+        ],
+        "photoCount": 1,
+        "inputCount": 1
+      }
+    ],
+    "decisions": [
+      {
+        "answer": "No",
+        "score": 0.7495588169153795
+      },
+      {
+        "answer": "No",
+        "score": 0.7119796237540131
+      }
+    ],
+    "sharedInputs": [],
+    "sharedInputCount": 0
+  },
+  {
+    "id": "193",
+    "final_answer": "Yes",
+    "audited_status": "2",
+    "mode": "static",
+    "distance": 0.5219422156898778,
+    "pair": "google_truth_pair",
+    "sharedCount": 0,
+    "sides": [
+      {
+        "name": "Champs du Poirier",
+        "address": "6 Rue de l'Europe, 17160 La Brousse, France",
+        "coords": [
+          45.9099857,
+          -0.3559673
+        ],
+        "type": "",
+        "sources": [
+          "google_api"
+        ],
+        "gid": "ChIJ7Y82SvHlAEgRpFpaO7If9bc",
+        "photos": [
+          "112"
+        ],
+        "inputs": [],
+        "selected": {
+          "name": "Champs du Poirier",
+          "address": "6 Rue de l'Europe, 17160 La Brousse, France",
+          "coords": [
+            45.9099857,
+            -0.3559673
+          ],
+          "gid": "ChIJ7Y82SvHlAEgRpFpaO7If9bc",
+          "kind": "winery",
+          "n": 1,
+          "status": "OPERATIONAL",
+          "source": "googles",
+          "match": "matched_google_source_id",
+          "photos": [
+            "112"
+          ]
+        },
+        "candidates": [
+          {
+            "name": "Champs du Poirier",
+            "address": "6 Rue de l'Europe, 17160 La Brousse, France",
+            "coords": [
+              45.9099857,
+              -0.3559673
+            ],
+            "gid": "ChIJ7Y82SvHlAEgRpFpaO7If9bc",
+            "kind": "winery",
+            "n": 1,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Cabinet médical des Drs. Geneau Poirier Chapron",
+            "address": "13 Rue du Champ de Foire, 17160 Matha, France",
+            "coords": [
+              45.8701213,
+              -0.3168735
+            ],
+            "gid": "ChIJ_____9jqAEgRxAafLEhUC4k",
+            "kind": "doctor",
+            "n": 1,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Champ du Poirier",
+            "address": "Champ du Poirier, 16290 Asnières-sur-Nouère, France",
+            "coords": [
+              45.730281999999995,
+              0.053022
+            ],
+            "gid": "ChIJdY3Hheso_kcR6khRJW-aXPw",
+            "kind": "natural_feature",
+            "n": 0,
+            "status": ""
+          }
+        ],
+        "photoCount": 1,
+        "inputCount": 0
+      },
+      {
+        "name": "Champs du Poirier",
+        "address": "6 Rue de l'Europe, 17160 La Brousse, France",
+        "coords": [
+          45.90999,
+          -0.35597
+        ],
+        "type": "Office and Industrial / Industrial Facilities / Factory",
+        "sources": [
+          "overture"
+        ],
+        "gid": "",
+        "photos": [],
+        "inputs": [],
+        "selected": {
+          "name": "Champs du Poirier",
+          "address": "6 Rue de l'Europe, 17160 La Brousse, France",
+          "coords": [
+            45.9099857,
+            -0.3559673
+          ],
+          "gid": "ChIJ7Y82SvHlAEgRpFpaO7If9bc",
+          "kind": "winery",
+          "n": 1,
+          "status": "OPERATIONAL",
+          "source": "corr_googles",
+          "match": "matched_google_exact_name",
+          "photos": [
+            "112"
+          ]
+        },
+        "candidates": [
+          {
+            "name": "Champs du Poirier",
+            "address": "6 Rue de l'Europe, 17160 La Brousse, France",
+            "coords": [
+              45.9099857,
+              -0.3559673
+            ],
+            "gid": "ChIJ7Y82SvHlAEgRpFpaO7If9bc",
+            "kind": "winery",
+            "n": 1,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Cabinet médical des Drs. Geneau Poirier Chapron",
+            "address": "13 Rue du Champ de Foire, 17160 Matha, France",
+            "coords": [
+              45.8701213,
+              -0.3168735
+            ],
+            "gid": "ChIJ_____9jqAEgRxAafLEhUC4k",
+            "kind": "doctor",
+            "n": 1,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Champ du Poirier",
+            "address": "Champ du Poirier, 16290 Asnières-sur-Nouère, France",
+            "coords": [
+              45.730281999999995,
+              0.053022
+            ],
+            "gid": "ChIJdY3Hheso_kcR6khRJW-aXPw",
+            "kind": "natural_feature",
+            "n": 0,
+            "status": ""
+          }
+        ],
+        "photoCount": 0,
+        "inputCount": 0
+      }
+    ],
+    "decisions": [
+      {
+        "answer": "Yes",
+        "score": null
+      },
+      {
+        "answer": "Yes",
+        "score": null
+      }
+    ],
+    "sharedInputs": [],
+    "sharedInputCount": 0
+  },
+  {
+    "id": "195",
+    "final_answer": "Yes",
+    "audited_status": "2",
+    "mode": "multimodal",
+    "distance": 35.78985479709141,
+    "pair": "original_pair",
+    "sharedCount": 0,
+    "sides": [
+      {
+        "name": "Premier Paper Deliveries",
+        "address": "Minworth, The Royal Town of Sutton Coldfield, Birmingham, Sutton Coldfield B76 1AF, UK",
+        "coords": [
+          52.5240953,
+          -1.7739171
+        ],
+        "type": "Other / Other / Other",
+        "sources": [
+          "google_api"
+        ],
+        "gid": "ChIJ28iGefyvcEgR8ymoDSzGnWw",
+        "photos": [],
+        "inputs": [],
+        "selected": null,
+        "candidates": [
+          {
+            "name": "Premier Paper Group",
+            "address": "Midpoint Pk/Kingsbury Rd, The Royal Town of Sutton Coldfield, Birmingham, Sutton Coldfield B76 1AF, UK",
+            "coords": [
+              52.524043199999994,
+              -1.7739974
+            ],
+            "gid": "ChIJTdHZ3fCvcEgRFdODXC2mRUc",
+            "kind": "wholesaler",
+            "n": 4,
+            "status": "OPERATIONAL"
+          }
+        ],
+        "photoCount": 0,
+        "inputCount": 0
+      },
+      {
+        "name": "Premier Paper Group",
+        "address": "Midpoint Pk/Kingsbury Rd, The Royal Town of Sutton Coldfield, Birmingham, Sutton Coldfield B76 1AF, UK",
+        "coords": [
+          52.52397,
+          -1.77343
+        ],
+        "type": "Office and Industrial / Business Facility / Company",
+        "sources": [
+          "overture",
+          "google_api"
+        ],
+        "gid": "",
+        "photos": [
+          "113",
+          "114",
+          "115",
+          "116"
+        ],
+        "inputs": [
+          "113",
+          "114",
+          "115",
+          "116"
+        ],
+        "selected": {
+          "name": "Premier Paper Group",
+          "address": "Midpoint Pk/Kingsbury Rd, The Royal Town of Sutton Coldfield, Birmingham, Sutton Coldfield B76 1AF, UK",
+          "coords": [
+            52.524043199999994,
+            -1.7739974
+          ],
+          "gid": "ChIJTdHZ3fCvcEgRFdODXC2mRUc",
+          "kind": "wholesaler",
+          "n": 4,
+          "status": "OPERATIONAL",
+          "source": "corr_googles",
+          "match": "matched_google_source_id",
+          "photos": [
+            "117",
+            "114",
+            "115",
+            "118"
+          ]
+        },
+        "candidates": [
+          {
+            "name": "Premier Paper Group",
+            "address": "Midpoint Pk/Kingsbury Rd, The Royal Town of Sutton Coldfield, Birmingham, Sutton Coldfield B76 1AF, UK",
+            "coords": [
+              52.524043199999994,
+              -1.7739974
+            ],
+            "gid": "ChIJTdHZ3fCvcEgRFdODXC2mRUc",
+            "kind": "wholesaler",
+            "n": 4,
+            "status": "OPERATIONAL"
+          }
+        ],
+        "photoCount": 4,
+        "inputCount": 4
+      }
+    ],
+    "decisions": [
+      {
+        "answer": "Yes",
+        "score": 0.5986067610428732
+      },
+      {
+        "answer": "Yes",
+        "score": 0.737526935870202
+      }
+    ],
+    "sharedInputs": [],
+    "sharedInputCount": 0
+  },
+  {
+    "id": "200",
+    "final_answer": "Yes",
+    "audited_status": "2",
+    "mode": "static",
+    "distance": 400.48677066190845,
+    "pair": "google_truth_pair",
+    "sharedCount": 0,
+    "sides": [
+      {
+        "name": "Studio 41",
+        "address": "Rua Eremita Santana do Nascimento, 37 - bloco 5 - Sala 41 - Vila Ema, São Vicente - SP, 11345-340, Brazil",
+        "coords": [
+          -23.9914416,
+          -46.4898032
+        ],
+        "type": "",
+        "sources": [
+          "google_api"
+        ],
+        "gid": "ChIJ_1gQ_EAZzpQRNU9ZPXI3ewo",
+        "photos": [],
+        "inputs": [],
+        "selected": {
+          "name": "Studio 41",
+          "address": "Rua Eremita Santana do Nascimento, 37 - bloco 5 - Sala 41 - Vila Ema, São Vicente - SP, 11345-340, Brazil",
+          "coords": [
+            -23.991441599999998,
+            -46.4898032
+          ],
+          "gid": "ChIJ_1gQ_EAZzpQRNU9ZPXI3ewo",
+          "kind": "beauty_salon",
+          "n": 1,
+          "status": "OPERATIONAL",
+          "source": "googles",
+          "match": "matched_google_source_id",
+          "photos": []
+        },
+        "candidates": [
+          {
+            "name": "Studio 41",
+            "address": "Rua Eremita Santana do Nascimento, 37 - bloco 5 - Sala 41 - Vila Ema, São Vicente - SP, 11345-340, Brazil",
+            "coords": [
+              -23.991441599999998,
+              -46.4898032
+            ],
+            "gid": "ChIJ_1gQ_EAZzpQRNU9ZPXI3ewo",
+            "kind": "beauty_salon",
+            "n": 1,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Studio41 Home Design Showroom",
+            "address": "2500 N Pulaski Rd, Chicago, IL 60639, USA",
+            "coords": [
+              41.9263042,
+              -87.72765230000002
+            ],
+            "gid": "ChIJ__8_pRrND4gRWmmD4lDHA3U",
+            "kind": "manufacturer",
+            "n": 4,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Studio 41 Arquitetura e Interiores",
+            "address": "Rua Cristiano Cleopath, 1733 - Alemães, Piracicaba - SP, 13419-310, Brazil",
+            "coords": [
+              -22.7234236,
+              -47.6371733
+            ],
+            "gid": "ChIJ4yEx0FYxxpQRbRol8rla8-o",
+            "kind": "service",
+            "n": 7,
+            "status": "OPERATIONAL"
+          }
+        ],
+        "photoCount": 1,
+        "inputCount": 0
+      },
+      {
+        "name": "Studio 41",
+        "address": "Rua Eremita Santa do Nascimento  35, São Vicente, SP, 11345-230, Brasil",
+        "coords": [
+          -23.99415,
+          -46.4924
+        ],
+        "type": "",
+        "sources": [
+          "overture"
+        ],
+        "gid": "",
+        "photos": [],
+        "inputs": [],
+        "selected": {
+          "name": "Studio 41",
+          "address": "Rua Eremita Santana do Nascimento, 37 - bloco 5 - Sala 41 - Vila Ema, São Vicente - SP, 11345-340, Brazil",
+          "coords": [
+            -23.991441599999998,
+            -46.4898032
+          ],
+          "gid": "ChIJ_1gQ_EAZzpQRNU9ZPXI3ewo",
+          "kind": "beauty_salon",
+          "n": 1,
+          "status": "OPERATIONAL",
+          "source": "corr_googles",
+          "match": "matched_google_exact_name",
+          "photos": []
+        },
+        "candidates": [
+          {
+            "name": "Studio 41",
+            "address": "Rua Eremita Santana do Nascimento, 37 - bloco 5 - Sala 41 - Vila Ema, São Vicente - SP, 11345-340, Brazil",
+            "coords": [
+              -23.991441599999998,
+              -46.4898032
+            ],
+            "gid": "ChIJ_1gQ_EAZzpQRNU9ZPXI3ewo",
+            "kind": "beauty_salon",
+            "n": 1,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Studio41 Home Design Showroom",
+            "address": "2500 N Pulaski Rd, Chicago, IL 60639, USA",
+            "coords": [
+              41.9263042,
+              -87.72765230000002
+            ],
+            "gid": "ChIJ__8_pRrND4gRWmmD4lDHA3U",
+            "kind": "manufacturer",
+            "n": 4,
+            "status": "OPERATIONAL"
+          },
+          {
+            "name": "Studio 41 Arquitetura e Interiores",
+            "address": "Rua Cristiano Cleopath, 1733 - Alemães, Piracicaba - SP, 13419-310, Brazil",
+            "coords": [
+              -22.7234236,
+              -47.6371733
+            ],
+            "gid": "ChIJ4yEx0FYxxpQRbRol8rla8-o",
+            "kind": "service",
+            "n": 7,
+            "status": "OPERATIONAL"
+          }
+        ],
+        "photoCount": 0,
+        "inputCount": 0
+      }
+    ],
+    "decisions": [
+      {
+        "answer": "Yes",
+        "score": null
+      },
+      {
+        "answer": "Yes",
+        "score": null
+      }
+    ],
+    "sharedInputs": [],
+    "sharedInputCount": 0
+  }
+]
