@@ -7,8 +7,8 @@
   <meta name="robots" content="noindex,nofollow,noarchive">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self'; img-src 'self' blob: data:; object-src 'none'; base-uri 'none'; form-action 'none'">
   <title>周测误合并复盘 · POI Case Atlas</title>
-  <link rel="icon" href="logo.svg"><link rel="stylesheet" href="style.css">
-  <script src="app.js" defer></script>
+  <link rel="icon" href="logo.svg"><link rel="stylesheet" href="style.css?v=truth2">
+  <script src="app.js?v=truth2" defer></script>
 </head>
 <body>
 <header class="topbar">
@@ -34,14 +34,20 @@
         </label>
         <button id="closeMenu" class="square mobile" data-icon="close" aria-label="关闭列表"></button>
       </div>
-      <div class="search"><span data-icon="search"></span><input type="search" id="search" placeholder="搜索 Case ID、候选 ID 或地点" aria-label="搜索当前案例" autocomplete="off"></div>
+      <div class="search"><span data-icon="search"></span><input type="search" id="search" placeholder="搜索 Case、POI、三方 ID 或地点" aria-label="搜索当前案例" autocomplete="off"></div>
       <div id="filters" aria-label="筛选案例"></div>
       <div class="row strip">
         <span id="num" aria-live="polite">正在读取…</span>
-        <label class="switch"><span data-icon="filter"></span><span id="modeText">全部判定方式</span><span data-icon="down"></span>
-          <select id="mode" aria-label="按判定方式筛选">
-            <option value="">全部判定方式</option><option value="multimodal">多模态</option>
-            <option value="static">规则直判</option><option value="text">纯文本</option>
+        <label class="switch"><span data-icon="filter"></span><span id="modeText">判定与真值筛选</span><span data-icon="down"></span>
+          <select id="mode" aria-label="按判定方式或候选真值的使用情况筛选">
+            <option value="">判定与真值筛选</option>
+            <optgroup label="真值选择">
+              <option value="adopted">双侧选中</option><option value="supplement">单侧补充</option><option value="skipped">双侧未选中</option>
+            </optgroup>
+            <optgroup label="判定方式">
+              <option value="multimodal">多模态</option>
+              <option value="static">规则直判</option><option value="text">纯文本</option>
+            </optgroup>
           </select>
         </label>
       </div>
@@ -55,6 +61,9 @@
   <p>本批评估将所有任务的真值设为 No（不合并）。按 <code>aidp_item_id</code> 去掉末尾的下划线和数字后分组，任一候选的 <code>final_answer</code> 为 Yes，就把该任务计为误合并。</p>
   <p>200 个任务中有 179 个误合并，占 89.50%。本站只展示这 179 个任务中的 435 条 Yes 记录。组内按 <code>corr_id</code> 去重后共 296 个候选。相同候选的不同记录均保留，可按编号分别查看。</p>
   <p>预测取自最终判定。435 条记录中有 426 条多模态、2 条纯文本和 7 条同 Google ID 规则直判。模型分值取自两路返回的 <code>prob</code>。</p>
+  <p>主 POI 缺少内部 ID，页面标出三方来源和三方 ID。对比 POI 的 ID 取自 <code>corr_poi.poi_id</code>。Case 编号仅用于定位任务。</p>
+  <p>候选真值按原文件的 <code>googles</code> 和 <code>corr_googles</code> 排列。A1 代表主侧第 1 项，B1 代表对比侧第 1 项。两侧都可以从任一列表选取。选中标记取自 <code>all_types_details.selection</code>，表示判重流程的选择，不代表人工核实结果。</p>
+  <p>8 条记录双侧选中，其中 7 条由规则直判，1 条以两个 Google 地点作为模型输入。4 条仅将对比侧候选用作补充，仍比较原始 POI。其余 423 条未触发真值匹配。</p>
   <p>资料来自本批结果和已有图片缓存。部分预览未公开，数量以原字段为准。图片按案例加载。页面不会调用外部搜索或地图服务。</p>
   <p>按 <kbd>←</kbd> <kbd>→</kbd> 切换案例或大图，按 <kbd>Esc</kbd> 关闭弹窗。复制链接会保留选中的误判记录。</p>
 </dialog>

@@ -1,6 +1,7 @@
 'use strict';
 const $ = id => document.getElementById(id);
 const paths = {
+  copy: 'M10 8h9a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-9a2 2 0 0 1-2-2v-9a2 2 0 0 1 2-2ZM4 16H3V5a2 2 0 0 1 2-2h11v1',
   search: 'M18 10a8 8 0 1 1-16 0 8 8 0 1 1 16 0ZM16 16l6 6',
   download: 'M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5',
   info: 'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0ZM12 11v5M12 7.5v.1',
@@ -33,7 +34,13 @@ const norm=v=>v.normalize('NFKD').replace(/\p{M}/gu,'').toLowerCase();
 const title=x=>x.name||'未命名地点';
 const dist=m=>m>=1000?(m/1000).toFixed(2)+' km':m.toFixed(m<1?2:1)+' m';
 const key=p=>p.aidp_item_id.split('_')[1];
-const lookup=g=>g.pairs.flatMap(p=>[p.aidp_item_id,p.corr_id,...p.sides.flatMap(s=>[s.name,s.address]),...p.google.flat().flatMap(s=>[s.name,s.gid])]);
+const lookup=g=>g.pairs.flatMap(p=>[p.aidp_item_id,p.corr_id,p.sides[0].source,p.sides[0].thirdId,...p.sides.flatMap(s=>[s.name,s.address]),...p.google.flat().flatMap(s=>[s.name,s.gid])]);
+const selectionType=p=>p.usesGoogle?'adopted':p.supplemental!=null?'supplement':'skipped';
+const sourceLabel=(side,index)=>(side?'B':'A')+(index+1);
+const choiceFor=(p,i)=>{
+  const ref=p.selected[i];
+  return ref?p.google[ref.side][ref.index]:null;
+};
 let all=[], visible=[], group, pair, tab='poi', category='all', query='', mode='', timer;
 let files={}, mediaStatus='', pending, thumbs={}, selected=[0,0,0], galleries=[], activeSide=0;
 function notify(s){
@@ -49,7 +56,7 @@ function drawer(open){
   if(open) $('search').focus();
 }
 function matches(p){
-  return (!mode||p.mode===mode)&&(!query||norm(lookup({pairs:[p]}).join(' ')).includes(query));
+  return (!mode||p.mode===mode||selectionType(p)===mode)&&(!query||norm(lookup({pairs:[p]}).join(' ')).includes(query));
 }
 function row(g){
   const thumbnail=thumbs[g.id];
@@ -79,7 +86,7 @@ function filter(preferred){
   visible=result.filter(g=>fits(g,category)).sort((a,b)=>
     ({hits:b.total-a.total,near:a.min-b.min,dist:b.max-a.max}[order]||a.order-b.order));
   $('num').textContent=`${visible.length} 个案例`;
-  $('modeText').textContent=modes[mode]||'全部判定方式';
+  $('modeText').textContent=$('mode').selectedOptions[0].textContent;
   $('orderText').textContent=$('order').selectedOptions[0].textContent;
   $('export').disabled=!visible.length;
   renderList();
@@ -164,6 +171,38 @@ function heading(g,p){
       </div>
     </div>`;
 }
+function truthSummary(p,i){
+  const s=p.sides[i],id=i?p.corr_id:s.thirdId;
+  const ref=p.selected[i],candidate=choiceFor(p,i);
+  const state=ref?(i===p.supplemental?'supplement':'adopted'):'skipped';
+  const labels={adopted:'已选中',supplement:'仅作补充',skipped:'未选中'};
+  const reasons={
+    separate_acc_rule:'住宿规则未触发真值匹配',
+    no_google_only_side:'两侧均非仅有 Google 源，未触发匹配',
+    incomplete_google_truth_pair:'缺少 Google 源 ID，未匹配到真值'
+  };
+  const usage=state==='supplement'?'仍比较原 POI':p.mode==='static'?'规则直判':'模型输入';
+  const method=ref?.method==='matched_google_exact_name'?'名称匹配':'来源 ID 匹配';
+  const slot=ref?sourceLabel(ref.side,ref.index):'';
+  const label=i?'对比 POI ID':'主 POI 三方 ID';
+  return `<section class="identity" aria-label="${label}与真值选择">
+    <div class="idline">
+      <span class="sideKey">${i?'B':'A'}</span><strong>${label}</strong>
+      <button type="button" class="identifier" title="复制${label}" data-copyid="${esc(id)}" aria-label="复制${label} ${esc(id)}">
+        ${i?'':`<span>${esc(s.source)}</span>`}<b>${esc(id)}</b>${icon('copy')}
+      </button>
+      ${i?'':'<small>内部 ID 未提供</small>'}
+    </div>
+    <div class="truthline">
+      <span class="outcome ${state}">${labels[state]}</span>
+      <span class="why">${ref?`${slot} · ${method} · ${usage}`:reasons[p.selectionReason]}</span>
+      <button class="openSet" data-tab="google" data-set="${i}" aria-label="查看${i?'对比':'主'} POI 候选真值">候选真值 ${p.google[i].length}${icon('next')}</button>
+    </div>
+    ${ref?`<button class="chosen" data-tab="google" data-slot="${slot}" title="定位到候选 ${slot}">
+      <span dir="auto">${esc(title(candidate))}</span><span class="placeId">${esc(candidate.gid)}</span>
+    </button>`:''}
+  </section>`;
+}
 function render(){
   selected=[0,0,0];
   $('detail').scrollTop=0;
@@ -174,7 +213,9 @@ function render(){
     return;
   }
   document.title=group.name+' · 周测误合并 | POI Case Atlas';
-  $('detail').innerHTML=`<div class="inner">${heading(group,pair)}<div class="tabs" id="tabs" aria-label="切换视图"></div>
+  $('detail').innerHTML=`<div class="inner">${heading(group,pair)}
+    <div class="pair identities">${truthSummary(pair,0)}${truthSummary(pair,1)}</div>
+    <div class="tabs" id="tabs" aria-label="切换视图"></div>
     <div id="panels"></div></div>`;
   renderContent();
 }
@@ -218,7 +259,7 @@ function side(i){
       ${field('pin',data.address||'未提供地址')}
       ${field('type',data.category||data.kind)}
       ${field('locate',coords(data))}
-      ${field('link',matched?data.gid:(i?'CORR ID  '+pair.corr_id:'Case ID  '+group.id))}
+      ${matched?field('link',data.gid):''}
       ${matched?'':more(s,i)}
     </div></article>`;
 }
@@ -235,11 +276,13 @@ function shared(epoch){
 }
 function candidates(side){
   const items=pair.google[side];
-  return `<section class="candidates"><h3>${side?'B · 对比 POI':'A · 主 POI'} <span>${items.length}</span></h3>
+  return `<section class="candidates" id="set${side}" tabindex="-1"><h3>${side?'B · 对比 POI':'A · 主 POI'} 候选真值 <span>${items.length}</span></h3>
     ${items.map((c,i)=>{
-      const targets=pair.selected.flatMap((s,j)=>s&&s.side===side&&s.index===i?[j?'B':'A']:[]);
-      return `<div class="candidate ${targets.length?'match':''}"><span>${i+1}</span>
-       <div><strong dir="auto">${esc(title(c))}</strong>${targets.length?`<b>${targets.join('、')} 侧匹配</b>`:''}
+      const targets=pair.selected.flatMap((s,j)=>s&&s.side===side&&s.index===i?[j]:[]);
+      const slot=sourceLabel(side,i),extra=targets.includes(pair.supplemental);
+      return `<div id="slot${slot}" tabindex="-1" class="candidate ${targets.length?(extra?'extra':'match'):''}"><span>${slot}</span>
+       <div><strong dir="auto">${esc(title(c))}</strong>
+       ${targets.map(j=>`<b>${j?'对比侧':'主侧'}${pair.supplemental===j?'仅作补充':'选中'}</b>`).join('')}
        <p dir="auto">${esc(c.address||'未提供地址')}</p>
        <small>${esc([c.kind,c.status,c.count+' 张关键图'].filter(Boolean).join(' · '))}</small>
        <p>${esc(coords(c))}</p><code class="gid">${esc(c.gid)}</code></div></div>`;
@@ -254,21 +297,22 @@ function decision(){
 function renderContent(){
   if(!pair||!$('tabs'))return;
   galleries=[];
-  const tabs={poi:'地点对比',same:`相同图片 <span>${pair.same.n}</span>`,input:'模型输入',google:`Google 候选 <span>${pair.google.flat().length}</span>`};
+  const tabs={poi:'地点对比',same:`相同图片 <span>${pair.same.n}</span>`,input:'模型输入',google:`候选真值 <span>${pair.google.flat().length}</span>`};
   $('tabs').innerHTML=Object.entries(tabs).map(([v,t])=>`<button data-tab="${v}" aria-pressed="${v===tab}">${t}</button>`).join('');
   const isInput=tab==='input',isGoogle=tab==='google';
   let html='';
   if(pair.mode==='static')html+=decision();
   if(tab==='same')html+=shared(false);
   else if(isGoogle){
-    html+=note('按文件中的候选顺序展示。图片数量取自各候选的 images 字段。')+`<div class="pair">${candidates(0)}${candidates(1)}</div>`;
+    html+=note('A、B 分别为主侧和对比侧的 Google 候选列表。两侧都能从任一列表中选取，标记对应实际选中的那一项。')+`<div class="pair">${candidates(0)}${candidates(1)}</div>`;
   }else if(isInput&&pair.mode==='static'){
     html+='<button class="see" data-tab="google">查看规则匹配的 Google 地点 →</button>';
   }else{
-    if(isInput) html+=note(pair.mode==='text'?'本条使用纯文本判断，无图片输入。':(pair.usesGoogle?'本次使用匹配到的 Google 地点。':'本次使用原始 POI 对。')+'下方只展示实际输入的图片。');
+    if(isInput) html+=note(pair.mode==='text'?'本条使用纯文本判断，无图片输入。':(pair.usesGoogle?'本次使用匹配到的 Google 地点。':pair.supplemental!=null?'本次比较原始 POI，并用对比侧选中的 Google 地点补充文字信息。':'本次使用原始 POI 对。')+'下方只展示实际输入的图片。');
     html+=`<div class="pair">${side(0)}${side(1)}</div>`;
     if(isInput&&pair.inputs[2].n)html+=shared(true);
     if(pair.mode!=='static')html+=decision();
+    if(!isInput)html+=`<div class="pair inlineCandidates">${candidates(0)}${candidates(1)}</div>`;
   }
   $('panels').innerHTML=html;
 }
@@ -325,6 +369,10 @@ $('detail').onclick=e=>{
   const el=e.target.closest('button');
   if(!el)return;
   const d=el.dataset;
+  if(d.copyid){
+    navigator.clipboard.writeText(d.copyid).then(()=>notify('已复制 ID')).catch(()=>window.prompt('复制 ID',d.copyid));
+    return;
+  }
   if(el.id==='copy')share();
   if(el.id==='prev')move(-1);
   if(el.id==='next')move(1);
@@ -338,6 +386,11 @@ $('detail').onclick=e=>{
     tab=d.tab;
     selected=[0,0,0];
     renderContent();
+    const target=d.slot?$('slot'+d.slot):d.set!==undefined?$('set'+d.set):null;
+    if(target){
+      target.focus({preventScroll:true});
+      target.scrollIntoView({block:'nearest'});
+    }
   }
   if(d.zoom!==undefined){
     if(d.index!==undefined)selected[2]=Number(d.index);
@@ -386,7 +439,7 @@ document.addEventListener('keydown',e=>{
 window.addEventListener('hashchange',()=>reset(location.hash.slice(1)));
 window.matchMedia('(max-width:900px)').addEventListener('change',()=>drawer(false));
 async function init(){
-  const response=await fetch('cases.json');
+  const response=await fetch('cases.json?v=truth2');
   if(!response.ok)throw Error('数据读取失败');
   all=await response.json();
   all.forEach((g,i)=>{
