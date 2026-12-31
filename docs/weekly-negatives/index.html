@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self'; img-src 'self' blob: data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>周测误合并复盘 · POI Case Atlas</title>
+  <link rel="icon" href="logo.svg"><link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+<header class="topbar">
+  <button id="menu" class="mobile square" data-icon="menu" aria-label="案例列表" aria-expanded="false" aria-controls="drawer"></button>
+  <img class="logo" src="logo.svg" alt="" width="34" height="34">
+  <strong class="brand">POI Case <span>Atlas</span></strong>
+  <span class="crumb">周测误合并复盘</span><span class="dataset">179 个案例 <i>·</i> 435 条记录</span>
+  <div class="actions">
+    <button id="help" aria-label="查看统计口径"><span data-icon="info"></span><span>统计口径</span></button>
+    <button id="export" class="primary" aria-label="导出筛选后的误判明细" disabled><span data-icon="download"></span><span>导出明细</span></button>
+  </div>
+</header>
+<div class="workspace">
+  <div id="shade" hidden></div>
+  <aside id="drawer" aria-label="误合并案例">
+    <div class="filters">
+      <div class="row"><h2>案例列表</h2>
+        <label class="switch"><span data-icon="sort"></span><span id="orderText">文件顺序</span>
+          <select id="order" aria-label="排序">
+            <option value="input">文件顺序</option><option value="hits">误判数最多</option>
+            <option value="dist">距离最远</option><option value="near">距离最近</option>
+          </select>
+        </label>
+        <button id="closeMenu" class="square mobile" data-icon="close" aria-label="关闭列表"></button>
+      </div>
+      <div class="search"><span data-icon="search"></span><input type="search" id="search" placeholder="搜索 Case ID、候选 ID 或地点" aria-label="搜索当前案例" autocomplete="off"></div>
+      <div id="filters" aria-label="筛选案例"></div>
+      <div class="row strip">
+        <span id="num" aria-live="polite">正在读取…</span>
+        <label class="switch"><span data-icon="filter"></span><span id="modeText">全部判定方式</span><span data-icon="down"></span>
+          <select id="mode" aria-label="按判定方式筛选">
+            <option value="">全部判定方式</option><option value="multimodal">多模态</option>
+            <option value="static">规则直判</option><option value="text">纯文本</option>
+          </select>
+        </label>
+      </div>
+    </div>
+    <nav id="list" aria-label="选择案例"></nav>
+  </aside>
+  <main id="detail" tabindex="-1"><div class="empty">正在加载案例…</div></main>
+</div>
+<dialog id="guide" aria-labelledby="guideTitle">
+  <div class="row"><h2 id="guideTitle">周测误合并统计口径</h2><button class="square" data-close data-icon="close" aria-label="关闭"></button></div>
+  <p>本批评估将所有任务的真值设为 No（不合并）。按 <code>aidp_item_id</code> 去掉末尾的下划线和数字后分组，任一候选的 <code>final_answer</code> 为 Yes，就把该任务计为误合并。</p>
+  <p>200 个任务中有 179 个误合并，占 89.50%。本站只展示这 179 个任务中的 435 条 Yes 记录。组内按 <code>corr_id</code> 去重后共 296 个候选。相同候选的不同记录均保留，可按编号分别查看。</p>
+  <p>预测取自最终判定。435 条记录中有 426 条多模态、2 条纯文本和 7 条同 Google ID 规则直判。模型分值取自两路返回的 <code>prob</code>。</p>
+  <p>资料来自本批结果和已有图片缓存。部分预览未公开，数量以原字段为准。图片按案例加载。页面不会调用外部搜索或地图服务。</p>
+  <p>按 <kbd>←</kbd> <kbd>→</kbd> 切换案例或大图，按 <kbd>Esc</kbd> 关闭弹窗。复制链接会保留选中的误判记录。</p>
+</dialog>
+<dialog id="viewer" aria-label="图片预览">
+  <div class="row"><strong id="photoTitle"></strong><button data-close class="square" data-icon="close" aria-label="关闭大图"></button></div>
+  <div class="slide"><button id="lastPic" class="square" data-icon="prev" aria-label="上一张"></button>
+    <img id="full" alt=""><button id="nextPic" class="square" data-icon="next" aria-label="下一张"></button></div>
+  <div id="counter"></div>
+</dialog>
+<div id="notice" role="status" hidden></div>
+</body>
+</html>
